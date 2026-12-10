@@ -7,7 +7,7 @@
    "key": "veterinarian",
    "kind": "business",
    "label": "Veterinarian",
-   "picked": 110,
+   "picked": 116,
    "provinces": [
     "AB",
     "BC",
@@ -15,6 +15,7 @@
     "NB",
     "NL",
     "NS",
+    "NU",
     "ON",
     "PE",
     "QC",
@@ -22,9 +23,9 @@
     "YT"
    ],
    "rule": "vet",
-   "seen": 1055,
+   "seen": 1116,
    "terminal": "countertop",
-   "viable": 764
+   "viable": 798
   },
   {
    "family": "retail",
@@ -33,7 +34,7 @@
    "key": "flowers_and_gifts_store",
    "kind": "business",
    "label": "Flowers and gifts store",
-   "picked": 89,
+   "picked": 93,
    "provinces": [
     "AB",
     "BC",
@@ -50,9 +51,9 @@
     "YT"
    ],
    "rule": "florist",
-   "seen": 2612,
+   "seen": 2765,
    "terminal": "countertop",
-   "viable": 1732
+   "viable": 1827
   },
   {
    "family": "salon",
@@ -61,7 +62,7 @@
    "key": "tattoo_and_piercing",
    "kind": "business",
    "label": "Tattoo and piercing",
-   "picked": 87,
+   "picked": 93,
    "provinces": [
     "AB",
     "BC",
@@ -76,9 +77,9 @@
     "YT"
    ],
    "rule": "tattoo",
-   "seen": 1985,
+   "seen": 2089,
    "terminal": "portable",
-   "viable": 1280
+   "viable": 1335
   },
   {
    "family": "restaurant",
@@ -87,7 +88,7 @@
    "key": "bakery",
    "kind": "business",
    "label": "Bakery",
-   "picked": 81,
+   "picked": 84,
    "provinces": [
     "AB",
     "BC",
@@ -103,9 +104,9 @@
     "YT"
    ],
    "rule": "cafe",
-   "seen": 2502,
+   "seen": 2648,
    "terminal": "countertop",
-   "viable": 1568
+   "viable": 1655
   },
   {
    "family": "landscaper",
@@ -114,7 +115,7 @@
    "key": "nursery_and_gardening_store",
    "kind": "business",
    "label": "Nursery and gardening store",
-   "picked": 79,
+   "picked": 82,
    "provinces": [
     "AB",
     "BC",
@@ -129,36 +130,9 @@
     "YT"
    ],
    "rule": "garden_center",
-   "seen": 709,
+   "seen": 751,
    "terminal": "countertop",
-   "viable": 483
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 85,
-   "key": "pet_store",
-   "kind": "business",
-   "label": "Pet store",
-   "picked": 73,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "pet_store",
-   "seen": 1356,
-   "terminal": "countertop",
-   "viable": 544
+   "viable": 505
   },
   {
    "family": "dental",
@@ -167,7 +141,7 @@
    "key": "dental_clinic",
    "kind": "business",
    "label": "Dental clinic",
-   "picked": 72,
+   "picked": 76,
    "provinces": [
     "AB",
     "BC",
@@ -184,9 +158,36 @@
     "YT"
    ],
    "rule": "dental",
-   "seen": 3925,
+   "seen": 4199,
    "terminal": "countertop",
-   "viable": 2689
+   "viable": 2846
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 85,
+   "key": "pet_store",
+   "kind": "business",
+   "label": "Pet store",
+   "picked": 75,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "pet_store",
+   "seen": 1430,
+   "terminal": "countertop",
+   "viable": 562
   },
   {
    "family": "wellness",
@@ -195,7 +196,7 @@
    "key": "chiropractic",
    "kind": "business",
    "label": "Chiropractic",
-   "picked": 64,
+   "picked": 67,
    "provinces": [
     "AB",
     "BC",
@@ -211,9 +212,9 @@
     "YT"
    ],
    "rule": "rehab",
-   "seen": 2101,
+   "seen": 2229,
    "terminal": "countertop",
-   "viable": 1638
+   "viable": 1730
   },
   {
    "family": "retail",
@@ -222,7 +223,7 @@
    "key": "convenience_store",
    "kind": "business",
    "label": "Convenience store",
-   "picked": 59,
+   "picked": 64,
    "provinces": [
     "AB",
     "BC",
@@ -239,36 +240,9 @@
     "YT"
    ],
    "rule": "convenience",
-   "seen": 3258,
+   "seen": 3460,
    "terminal": "countertop",
-   "viable": 1025
-  },
-  {
-   "family": "salon",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 91,
-   "key": "hair_salon",
-   "kind": "business",
-   "label": "Hair salon",
-   "picked": 58,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "salon",
-   "seen": 5861,
-   "terminal": "portable",
-   "viable": 4307
+   "viable": 1101
   },
   {
    "family": "wellness",
@@ -277,7 +251,7 @@
    "key": "gym",
    "kind": "business",
    "label": "Gym",
-   "picked": 57,
+   "picked": 61,
    "provinces": [
     "AB",
     "BC",
@@ -294,9 +268,36 @@
     "YT"
    ],
    "rule": "fitness",
-   "seen": 3737,
+   "seen": 3953,
    "terminal": "countertop",
-   "viable": 2088
+   "viable": 2198
+  },
+  {
+   "family": "salon",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 91,
+   "key": "hair_salon",
+   "kind": "business",
+   "label": "Hair salon",
+   "picked": 59,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "salon",
+   "seen": 6225,
+   "terminal": "portable",
+   "viable": 4583
   },
   {
    "family": "automotive",
@@ -305,7 +306,7 @@
    "key": "automotive_repair",
    "kind": "business",
    "label": "Automotive repair",
-   "picked": 56,
+   "picked": 58,
    "provinces": [
     "AB",
     "BC",
@@ -322,9 +323,9 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 6431,
+   "seen": 6868,
    "terminal": "countertop",
-   "viable": 3941
+   "viable": 4222
   },
   {
    "family": "transport",
@@ -333,7 +334,7 @@
    "key": "towing_service",
    "kind": "business",
    "label": "Towing service",
-   "picked": 54,
+   "picked": 58,
    "provinces": [
     "AB",
     "BC",
@@ -349,9 +350,9 @@
     "YT"
    ],
    "rule": "towing",
-   "seen": 618,
+   "seen": 655,
    "terminal": "mobile",
-   "viable": 317
+   "viable": 333
   },
   {
    "family": "restaurant",
@@ -360,7 +361,7 @@
    "key": "food_truck_stand",
    "kind": "business",
    "label": "Food truck stand",
-   "picked": 53,
+   "picked": 55,
    "provinces": [
     "AB",
     "BC",
@@ -375,9 +376,9 @@
     "YT"
    ],
    "rule": "food_truck",
-   "seen": 505,
+   "seen": 541,
    "terminal": "mobile",
-   "viable": 259
+   "viable": 270
   },
   {
    "family": "wellness",
@@ -386,7 +387,7 @@
    "key": "martial_arts_club",
    "kind": "business",
    "label": "Martial arts club",
-   "picked": 52,
+   "picked": 54,
    "provinces": [
     "AB",
     "BC",
@@ -401,9 +402,61 @@
     "YT"
    ],
    "rule": "martial_arts",
-   "seen": 1867,
+   "seen": 1989,
    "terminal": "countertop",
-   "viable": 1500
+   "viable": 1598
+  },
+  {
+   "family": "vet",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 88,
+   "key": "pet_groomer",
+   "kind": "business",
+   "label": "Pet groomer",
+   "picked": 51,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "pet_services",
+   "seen": 976,
+   "terminal": "portable",
+   "viable": 646
+  },
+  {
+   "family": "landscaper",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "landscaping",
+   "kind": "business",
+   "label": "Landscaping",
+   "picked": 50,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "landscaping",
+   "seen": 1338,
+   "terminal": "mobile",
+   "viable": 600
   },
   {
    "family": "automotive",
@@ -427,70 +480,18 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 1044,
+   "seen": 1097,
    "terminal": "countertop",
-   "viable": 519
+   "viable": 536
   },
   {
-   "family": "vet",
+   "family": "trades",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 88,
-   "key": "pet_groomer",
+   "fit": 76,
+   "key": "contractor",
    "kind": "business",
-   "label": "Pet groomer",
+   "label": "Contractor",
    "picked": 49,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "pet_services",
-   "seen": 928,
-   "terminal": "portable",
-   "viable": 622
-  },
-  {
-   "family": "landscaper",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 78,
-   "key": "landscaping",
-   "kind": "business",
-   "label": "Landscaping",
-   "picked": 48,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "landscaping",
-   "seen": 1264,
-   "terminal": "mobile",
-   "viable": 571
-  },
-  {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 68,
-   "key": "auto_dealer",
-   "kind": "business",
-   "label": "Auto dealer",
-   "picked": 46,
    "provinces": [
     "AB",
     "BC",
@@ -505,10 +506,10 @@
     "SK",
     "YT"
    ],
-   "rule": "auto_sales",
-   "seen": 3714,
-   "terminal": "countertop",
-   "viable": 1901
+   "rule": "trades",
+   "seen": 4991,
+   "terminal": "mobile",
+   "viable": 2892
   },
   {
    "family": "other",
@@ -517,7 +518,7 @@
    "key": "unknown",
    "kind": "business",
    "label": "Unknown",
-   "picked": 45,
+   "picked": 48,
    "provinces": [
     "AB",
     "BC",
@@ -534,18 +535,18 @@
     "YT"
    ],
    "rule": "unknown",
-   "seen": 10232,
+   "seen": 10833,
    "terminal": "countertop",
-   "viable": 6213
+   "viable": 6582
   },
   {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 76,
-   "key": "contractor",
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 68,
+   "key": "auto_dealer",
    "kind": "business",
-   "label": "Contractor",
-   "picked": 45,
+   "label": "Auto dealer",
+   "picked": 48,
    "provinces": [
     "AB",
     "BC",
@@ -560,36 +561,10 @@
     "SK",
     "YT"
    ],
-   "rule": "trades",
-   "seen": 4688,
-   "terminal": "mobile",
-   "viable": 2709
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 92,
-   "key": "bar_and_grill_restaurant",
-   "kind": "business",
-   "label": "Bar and grill restaurant",
-   "picked": 45,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "bars",
-   "seen": 817,
-   "terminal": "portable",
-   "viable": 427
+   "rule": "auto_sales",
+   "seen": 3949,
+   "terminal": "countertop",
+   "viable": 2010
   },
   {
    "family": "wellness",
@@ -598,7 +573,7 @@
    "key": "optometry",
    "kind": "business",
    "label": "Optometry",
-   "picked": 44,
+   "picked": 46,
    "provinces": [
     "AB",
     "BC",
@@ -613,202 +588,18 @@
     "YT"
    ],
    "rule": "eye_ear",
-   "seen": 1426,
+   "seen": 1507,
    "terminal": "countertop",
-   "viable": 862
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 85,
-   "key": "butcher_shop",
-   "kind": "business",
-   "label": "Butcher shop",
-   "picked": 43,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "food_retail",
-   "seen": 594,
-   "terminal": "countertop",
-   "viable": 412
-  },
-  {
-   "family": "spa",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 90,
-   "key": "massage_therapy",
-   "kind": "business",
-   "label": "Massage therapy",
-   "picked": 42,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "spa",
-   "seen": 3180,
-   "terminal": "portable",
-   "viable": 1852
-  },
-  {
-   "family": "salon",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 91,
-   "key": "barber",
-   "kind": "business",
-   "label": "Barber",
-   "picked": 41,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "salon",
-   "seen": 2444,
-   "terminal": "portable",
-   "viable": 1637
+   "viable": 905
   },
   {
    "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 78,
-   "key": "caterer",
-   "kind": "business",
-   "label": "Caterer",
-   "picked": 41,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "catering",
-   "seen": 927,
-   "terminal": "mobile",
-   "viable": 514
-  },
-  {
-   "family": "spa",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 90,
-   "key": "day_spa",
-   "kind": "business",
-   "label": "Day spa",
-   "picked": 41,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "spa",
-   "seen": 444,
-   "terminal": "portable",
-   "viable": 317
-  },
-  {
-   "family": "retail",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 86,
-   "key": "clothing_store",
-   "kind": "business",
-   "label": "Clothing store",
-   "picked": 38,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "fashion",
-   "seen": 4267,
-   "terminal": "countertop",
-   "viable": 2275
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 80,
-   "key": "it_service_and_computer_repair",
-   "kind": "business",
-   "label": "It service and computer repair",
-   "picked": 38,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "repair",
-   "seen": 1981,
-   "terminal": "countertop",
-   "viable": 1560
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
    "fit": 92,
-   "key": "brewery",
+   "key": "bar_and_grill_restaurant",
    "kind": "business",
-   "label": "Brewery",
-   "picked": 38,
+   "label": "Bar and grill restaurant",
+   "picked": 46,
    "provinces": [
     "AB",
     "BC",
@@ -823,18 +614,45 @@
     "YT"
    ],
    "rule": "bars",
-   "seen": 648,
+   "seen": 864,
    "terminal": "portable",
-   "viable": 462
+   "viable": 452
   },
   {
-   "family": "vet",
+   "family": "spa",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 88,
-   "key": "animal_or_pet_service",
+   "fit": 90,
+   "key": "massage_therapy",
    "kind": "business",
-   "label": "Animal or pet service",
-   "picked": 38,
+   "label": "Massage therapy",
+   "picked": 44,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "spa",
+   "seen": 3322,
+   "terminal": "portable",
+   "viable": 1937
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 85,
+   "key": "butcher_shop",
+   "kind": "business",
+   "label": "Butcher shop",
+   "picked": 44,
    "provinces": [
     "AB",
     "BC",
@@ -848,19 +666,19 @@
     "SK",
     "YT"
    ],
-   "rule": "pet_services",
-   "seen": 535,
-   "terminal": "portable",
-   "viable": 293
+   "rule": "food_retail",
+   "seen": 618,
+   "terminal": "countertop",
+   "viable": 422
   },
   {
    "family": "salon",
-   "first_seen": "2026-10-19T18:44:44Z",
+   "first_seen": "2026-10-19T18:44:45Z",
    "fit": 91,
-   "key": "beauty_salon",
+   "key": "barber",
    "kind": "business",
-   "label": "Beauty salon",
-   "picked": 37,
+   "label": "Barber",
+   "picked": 43,
    "provinces": [
     "AB",
     "BC",
@@ -876,9 +694,61 @@
     "YT"
    ],
    "rule": "salon",
-   "seen": 6090,
+   "seen": 2601,
    "terminal": "portable",
-   "viable": 3895
+   "viable": 1753
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "caterer",
+   "kind": "business",
+   "label": "Caterer",
+   "picked": 43,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "catering",
+   "seen": 979,
+   "terminal": "mobile",
+   "viable": 533
+  },
+  {
+   "family": "spa",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 90,
+   "key": "day_spa",
+   "kind": "business",
+   "label": "Day spa",
+   "picked": 42,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "spa",
+   "seen": 458,
+   "terminal": "portable",
+   "viable": 322
   },
   {
    "family": "retail",
@@ -887,7 +757,7 @@
    "key": "pharmacy",
    "kind": "business",
    "label": "Pharmacy",
-   "picked": 37,
+   "picked": 41,
    "provinces": [
     "AB",
     "BC",
@@ -904,9 +774,9 @@
     "YT"
    ],
    "rule": "pharmacy",
-   "seen": 4343,
+   "seen": 4602,
    "terminal": "countertop",
-   "viable": 1633
+   "viable": 1718
   },
   {
    "family": "retail",
@@ -915,7 +785,7 @@
    "key": "sporting_goods_store",
    "kind": "business",
    "label": "Sporting goods store",
-   "picked": 37,
+   "picked": 41,
    "provinces": [
     "AB",
     "BC",
@@ -931,9 +801,142 @@
     "YT"
    ],
    "rule": "sporting",
-   "seen": 1383,
+   "seen": 1460,
    "terminal": "countertop",
-   "viable": 794
+   "viable": 834
+  },
+  {
+   "family": "vet",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 88,
+   "key": "animal_or_pet_service",
+   "kind": "business",
+   "label": "Animal or pet service",
+   "picked": 41,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "pet_services",
+   "seen": 570,
+   "terminal": "portable",
+   "viable": 306
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 86,
+   "key": "clothing_store",
+   "kind": "business",
+   "label": "Clothing store",
+   "picked": 40,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "fashion",
+   "seen": 4520,
+   "terminal": "countertop",
+   "viable": 2399
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 80,
+   "key": "it_service_and_computer_repair",
+   "kind": "business",
+   "label": "It service and computer repair",
+   "picked": 40,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "repair",
+   "seen": 2106,
+   "terminal": "countertop",
+   "viable": 1657
+  },
+  {
+   "family": "salon",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 91,
+   "key": "beauty_salon",
+   "kind": "business",
+   "label": "Beauty salon",
+   "picked": 39,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "salon",
+   "seen": 6401,
+   "terminal": "portable",
+   "viable": 4112
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 92,
+   "key": "brewery",
+   "kind": "business",
+   "label": "Brewery",
+   "picked": 39,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "bars",
+   "seen": 678,
+   "terminal": "portable",
+   "viable": 477
   },
   {
    "family": "retail",
@@ -942,7 +945,7 @@
    "key": "bike_store",
    "kind": "business",
    "label": "Bike store",
-   "picked": 37,
+   "picked": 38,
    "provinces": [
     "AB",
     "BC",
@@ -957,35 +960,9 @@
     "YT"
    ],
    "rule": "sporting",
-   "seen": 584,
+   "seen": 614,
    "terminal": "countertop",
-   "viable": 418
-  },
-  {
-   "family": "dental",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 90,
-   "key": "general_dentistry",
-   "kind": "business",
-   "label": "General dentistry",
-   "picked": 35,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "dental",
-   "seen": 1914,
-   "terminal": "countertop",
-   "viable": 1196
+   "viable": 438
   },
   {
    "family": "other",
@@ -994,7 +971,7 @@
    "key": "printing_service",
    "kind": "business",
    "label": "Printing service",
-   "picked": 34,
+   "picked": 36,
    "provinces": [
     "AB",
     "BC",
@@ -1009,9 +986,35 @@
     "YT"
    ],
    "rule": "print",
-   "seen": 2043,
+   "seen": 2156,
    "terminal": "countertop",
-   "viable": 1505
+   "viable": 1593
+  },
+  {
+   "family": "dental",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 90,
+   "key": "general_dentistry",
+   "kind": "business",
+   "label": "General dentistry",
+   "picked": 36,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "dental",
+   "seen": 2046,
+   "terminal": "countertop",
+   "viable": 1256
   },
   {
    "family": "retail",
@@ -1020,7 +1023,7 @@
    "key": "building_supply_store",
    "kind": "business",
    "label": "Building supply store",
-   "picked": 32,
+   "picked": 35,
    "provinces": [
     "AB",
     "BC",
@@ -1036,9 +1039,9 @@
     "YT"
    ],
    "rule": "home_goods",
-   "seen": 3037,
+   "seen": 3218,
    "terminal": "countertop",
-   "viable": 2558
+   "viable": 2698
   },
   {
    "family": "other",
@@ -1047,7 +1050,7 @@
    "key": "golf_course",
    "kind": "business",
    "label": "Golf course",
-   "picked": 31,
+   "picked": 33,
    "provinces": [
     "AB",
     "BC",
@@ -1063,9 +1066,92 @@
     "YT"
    ],
    "rule": "golf_ski",
-   "seen": 432,
+   "seen": 451,
    "terminal": "portable",
-   "viable": 354
+   "viable": 370
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 72,
+   "key": "hotel",
+   "kind": "business",
+   "label": "Hotel",
+   "picked": 32,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "lodging",
+   "seen": 2507,
+   "terminal": "countertop",
+   "viable": 1239
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 45,
+   "key": "building_or_construction_service",
+   "kind": "business",
+   "label": "Building or construction service",
+   "picked": 31,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "construction",
+   "seen": 2682,
+   "terminal": "mobile",
+   "viable": 1174
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 66,
+   "key": "sport_league",
+   "kind": "business",
+   "label": "Sport league",
+   "picked": 31,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "g_sport",
+   "seen": 1285,
+   "terminal": "countertop",
+   "viable": 883
   },
   {
    "family": "wellness",
@@ -1088,17 +1174,17 @@
     "SK"
    ],
    "rule": "eye_ear",
-   "seen": 313,
+   "seen": 326,
    "terminal": "countertop",
-   "viable": 136
+   "viable": 140
   },
   {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 45,
-   "key": "building_or_construction_service",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "arts_crafts_and_hobby_store",
    "kind": "business",
-   "label": "Building or construction service",
+   "label": "Arts crafts and hobby store",
    "picked": 30,
    "provinces": [
     "AB",
@@ -1115,10 +1201,65 @@
     "SK",
     "YT"
    ],
-   "rule": "construction",
-   "seen": 2547,
+   "rule": "hobby",
+   "seen": 1152,
+   "terminal": "countertop",
+   "viable": 724
+  },
+  {
+   "family": "transport",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 66,
+   "key": "self_storage_facility",
+   "kind": "business",
+   "label": "Self storage facility",
+   "picked": 30,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "courier",
+   "seen": 700,
    "terminal": "mobile",
-   "viable": 1113
+   "viable": 464
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 93,
+   "key": "cafe",
+   "kind": "business",
+   "label": "Cafe",
+   "picked": 29,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "cafe",
+   "seen": 2685,
+   "terminal": "countertop",
+   "viable": 1888
   },
   {
    "family": "spa",
@@ -1143,17 +1284,43 @@
     "YT"
    ],
    "rule": "spa",
-   "seen": 2975,
+   "seen": 3110,
    "terminal": "portable",
-   "viable": 1714
+   "viable": 1800
+  },
+  {
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 90,
+   "key": "auto_detailing",
+   "kind": "business",
+   "label": "Auto detailing",
+   "picked": 29,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "auto_service",
+   "seen": 1240,
+   "terminal": "countertop",
+   "viable": 714
   },
   {
    "family": "other",
    "first_seen": "2026-10-19T18:44:45Z",
    "fit": 72,
-   "key": "hotel",
+   "key": "bed_and_breakfast",
    "kind": "business",
-   "label": "Hotel",
+   "label": "Bed and breakfast",
    "picked": 29,
    "provinces": [
     "AB",
@@ -1171,91 +1338,9 @@
     "YT"
    ],
    "rule": "lodging",
-   "seen": 2383,
+   "seen": 643,
    "terminal": "countertop",
-   "viable": 1181
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 66,
-   "key": "sport_league",
-   "kind": "business",
-   "label": "Sport league",
-   "picked": 29,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "g_sport",
-   "seen": 1222,
-   "terminal": "countertop",
-   "viable": 843
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "arts_crafts_and_hobby_store",
-   "kind": "business",
-   "label": "Arts crafts and hobby store",
-   "picked": 29,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "hobby",
-   "seen": 1095,
-   "terminal": "countertop",
-   "viable": 689
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 66,
-   "key": "self_storage_facility",
-   "kind": "business",
-   "label": "Self storage facility",
-   "picked": 29,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "courier",
-   "seen": 670,
-   "terminal": "mobile",
-   "viable": 447
+   "viable": 519
   },
   {
    "family": "other",
@@ -1279,117 +1364,9 @@
     "YT"
    ],
    "rule": "funeral",
-   "seen": 654,
+   "seen": 688,
    "terminal": "countertop",
-   "viable": 425
-  },
-  {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 90,
-   "key": "auto_detailing",
-   "kind": "business",
-   "label": "Auto detailing",
-   "picked": 28,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "auto_service",
-   "seen": 1177,
-   "terminal": "countertop",
-   "viable": 679
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 93,
-   "key": "cafe",
-   "kind": "business",
-   "label": "Cafe",
-   "picked": 27,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "cafe",
-   "seen": 2536,
-   "terminal": "countertop",
-   "viable": 1788
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 72,
-   "key": "bed_and_breakfast",
-   "kind": "business",
-   "label": "Bed and breakfast",
-   "picked": 27,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "lodging",
-   "seen": 609,
-   "terminal": "countertop",
-   "viable": 495
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 86,
-   "key": "florist",
-   "kind": "business",
-   "label": "Florist",
-   "picked": 27,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "florist",
-   "seen": 467,
-   "terminal": "countertop",
-   "viable": 401
+   "viable": 443
   },
   {
    "family": "retail",
@@ -1398,7 +1375,7 @@
    "key": "gas_station",
    "kind": "business",
    "label": "Gas station",
-   "picked": 27,
+   "picked": 29,
    "provinces": [
     "AB",
     "BC",
@@ -1415,18 +1392,18 @@
     "YT"
    ],
    "rule": "convenience",
-   "seen": 3321,
+   "seen": 3454,
    "terminal": "countertop",
-   "viable": 368
+   "viable": 381
   },
   {
-   "family": "professional",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 32,
-   "key": "accountant",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 85,
+   "key": "grocery_store",
    "kind": "business",
-   "label": "Accountant",
-   "picked": 26,
+   "label": "Grocery store",
+   "picked": 28,
    "provinces": [
     "AB",
     "BC",
@@ -1435,6 +1412,61 @@
     "NL",
     "NS",
     "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "food_retail",
+   "seen": 3959,
+   "terminal": "countertop",
+   "viable": 1946
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 86,
+   "key": "florist",
+   "kind": "business",
+   "label": "Florist",
+   "picked": 28,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "florist",
+   "seen": 494,
+   "terminal": "countertop",
+   "viable": 425
+  },
+  {
+   "family": "professional",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 32,
+   "key": "accountant",
+   "kind": "business",
+   "label": "Accountant",
+   "picked": 27,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
     "ON",
     "PE",
     "QC",
@@ -1442,9 +1474,117 @@
     "YT"
    ],
    "rule": "accounting",
-   "seen": 2505,
+   "seen": 2642,
    "terminal": "countertop",
-   "viable": 1753
+   "viable": 1850
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 72,
+   "key": "party_and_event_planning",
+   "kind": "business",
+   "label": "Party and event planning",
+   "picked": 27,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "photo_events",
+   "seen": 2893,
+   "terminal": "mobile",
+   "viable": 1579
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 70,
+   "key": "liquor_store",
+   "kind": "business",
+   "label": "Liquor store",
+   "picked": 27,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "liquor",
+   "seen": 1599,
+   "terminal": "countertop",
+   "viable": 712
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 88,
+   "key": "acupuncture",
+   "kind": "business",
+   "label": "Acupuncture",
+   "picked": 27,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "rehab",
+   "seen": 790,
+   "terminal": "countertop",
+   "viable": 593
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 48,
+   "key": "art_gallery",
+   "kind": "business",
+   "label": "Art gallery",
+   "picked": 26,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "culture",
+   "seen": 1977,
+   "terminal": "portable",
+   "viable": 1368
   },
   {
    "family": "other",
@@ -1470,145 +1610,9 @@
     "YT"
    ],
    "rule": "travel",
-   "seen": 2076,
+   "seen": 2185,
    "terminal": "countertop",
-   "viable": 1008
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 70,
-   "key": "liquor_store",
-   "kind": "business",
-   "label": "Liquor store",
-   "picked": 26,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "liquor",
-   "seen": 1535,
-   "terminal": "countertop",
-   "viable": 695
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 88,
-   "key": "acupuncture",
-   "kind": "business",
-   "label": "Acupuncture",
-   "picked": 26,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "rehab",
-   "seen": 754,
-   "terminal": "countertop",
-   "viable": 570
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 85,
-   "key": "grocery_store",
-   "kind": "business",
-   "label": "Grocery store",
-   "picked": 25,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "food_retail",
-   "seen": 3755,
-   "terminal": "countertop",
-   "viable": 1846
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 72,
-   "key": "party_and_event_planning",
-   "kind": "business",
-   "label": "Party and event planning",
-   "picked": 25,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "photo_events",
-   "seen": 2733,
-   "terminal": "mobile",
-   "viable": 1487
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 48,
-   "key": "art_gallery",
-   "kind": "business",
-   "label": "Art gallery",
-   "picked": 25,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "culture",
-   "seen": 1877,
-   "terminal": "portable",
-   "viable": 1300
+   "viable": 1068
   },
   {
    "family": "transport",
@@ -1617,7 +1621,7 @@
    "key": "freight_and_cargo_service",
    "kind": "business",
    "label": "Freight and cargo service",
-   "picked": 25,
+   "picked": 26,
    "provinces": [
     "AB",
     "BC",
@@ -1633,9 +1637,9 @@
     "YT"
    ],
    "rule": "freight",
-   "seen": 1365,
+   "seen": 1428,
    "terminal": "mobile",
-   "viable": 798
+   "viable": 835
   },
   {
    "family": "retail",
@@ -1644,7 +1648,7 @@
    "key": "vitamin_and_supplement_store",
    "kind": "business",
    "label": "Vitamin and supplement store",
-   "picked": 25,
+   "picked": 26,
    "provinces": [
     "AB",
     "BC",
@@ -1659,9 +1663,36 @@
     "YT"
    ],
    "rule": "beauty_retail",
-   "seen": 366,
+   "seen": 387,
    "terminal": "countertop",
-   "viable": 141
+   "viable": 145
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "electronics_store",
+   "kind": "business",
+   "label": "Electronics store",
+   "picked": 25,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "electronics",
+   "seen": 1754,
+   "terminal": "countertop",
+   "viable": 1162
   },
   {
    "family": "other",
@@ -1686,9 +1717,62 @@
     "YT"
    ],
    "rule": "g_arts",
-   "seen": 1624,
+   "seen": 1719,
    "terminal": "portable",
-   "viable": 715
+   "viable": 749
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:47Z",
+   "fit": 84,
+   "key": "antique_store",
+   "kind": "business",
+   "label": "Antique store",
+   "picked": 24,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "hobby",
+   "seen": 463,
+   "terminal": "countertop",
+   "viable": 351
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "laundromat",
+   "kind": "business",
+   "label": "Laundromat",
+   "picked": 24,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "cleaners",
+   "seen": 438,
+   "terminal": "countertop",
+   "viable": 308
   },
   {
    "family": "restaurant",
@@ -1713,17 +1797,98 @@
     "YT"
    ],
    "rule": "g_food",
-   "seen": 190,
+   "seen": 198,
    "terminal": "portable",
-   "viable": 87
+   "viable": 89
+  },
+  {
+   "family": "professional",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 28,
+   "key": "attorney_or_law_firm",
+   "kind": "business",
+   "label": "Attorney or law firm",
+   "picked": 23,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "legal",
+   "seen": 3821,
+   "terminal": "countertop",
+   "viable": 2784
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 74,
+   "key": "carpet_store",
+   "kind": "business",
+   "label": "Carpet store",
+   "picked": 23,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "cleaning",
+   "seen": 924,
+   "terminal": "mobile",
+   "viable": 650
   },
   {
    "family": "retail",
-   "first_seen": "2026-10-19T18:44:47Z",
-   "fit": 84,
-   "key": "antique_store",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 85,
+   "key": "farmers_market",
    "kind": "business",
-   "label": "Antique store",
+   "label": "Farmers market",
+   "picked": 23,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "food_retail",
+   "seen": 588,
+   "terminal": "countertop",
+   "viable": 390
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "dry_cleaning",
+   "kind": "business",
+   "label": "Dry cleaning",
    "picked": 23,
    "provinces": [
     "AB",
@@ -1738,10 +1903,10 @@
     "SK",
     "YT"
    ],
-   "rule": "hobby",
-   "seen": 433,
+   "rule": "cleaners",
+   "seen": 595,
    "terminal": "countertop",
-   "viable": 329
+   "viable": 321
   },
   {
    "family": "vet",
@@ -1764,17 +1929,17 @@
     "YT"
    ],
    "rule": "pet_services",
-   "seen": 263,
+   "seen": 272,
    "terminal": "portable",
-   "viable": 210
+   "viable": 216
   },
   {
-   "family": "professional",
+   "family": "spa",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 28,
-   "key": "attorney_or_law_firm",
+   "fit": 90,
+   "key": "medical_spa",
    "kind": "business",
-   "label": "Attorney or law firm",
+   "label": "Medical spa",
    "picked": 22,
    "provinces": [
     "AB",
@@ -1783,52 +1948,50 @@
     "NB",
     "NL",
     "NS",
-    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "spa",
+   "seen": 1283,
+   "terminal": "portable",
+   "viable": 933
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 92,
+   "key": "bar",
+   "kind": "business",
+   "label": "Bar",
+   "picked": 22,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "legal",
-   "seen": 3597,
-   "terminal": "countertop",
-   "viable": 2628
+   "rule": "bars",
+   "seen": 1368,
+   "terminal": "portable",
+   "viable": 775
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:49Z",
    "fit": 78,
-   "key": "electronics_store",
+   "key": "auto_customization",
    "kind": "business",
-   "label": "Electronics store",
-   "picked": 22,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "electronics",
-   "seen": 1645,
-   "terminal": "countertop",
-   "viable": 1089
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "dry_cleaning",
-   "kind": "business",
-   "label": "Dry cleaning",
+   "label": "Auto customization",
    "picked": 22,
    "provinces": [
     "AB",
@@ -1838,42 +2001,13 @@
     "NL",
     "NS",
     "ON",
-    "PE",
     "QC",
-    "SK",
-    "YT"
+    "SK"
    ],
-   "rule": "cleaners",
-   "seen": 558,
+   "rule": "g_auto",
+   "seen": 257,
    "terminal": "countertop",
-   "viable": 303
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "laundromat",
-   "kind": "business",
-   "label": "Laundromat",
-   "picked": 22,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "cleaners",
-   "seen": 410,
-   "terminal": "countertop",
-   "viable": 289
+   "viable": 169
   },
   {
    "family": "retail",
@@ -1898,9 +2032,35 @@
     "YT"
    ],
    "rule": "fashion",
-   "seen": 2146,
+   "seen": 2272,
    "terminal": "countertop",
-   "viable": 1446
+   "viable": 1534
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 88,
+   "key": "physical_therapy",
+   "kind": "business",
+   "label": "Physical therapy",
+   "picked": 21,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "rehab",
+   "seen": 2587,
+   "terminal": "countertop",
+   "viable": 1264
   },
   {
    "family": "wellness",
@@ -1925,42 +2085,17 @@
     "YT"
    ],
    "rule": "rehab",
-   "seen": 2166,
+   "seen": 2284,
    "terminal": "countertop",
-   "viable": 1155
-  },
-  {
-   "family": "spa",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 90,
-   "key": "medical_spa",
-   "kind": "business",
-   "label": "Medical spa",
-   "picked": 21,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "spa",
-   "seen": 1212,
-   "terminal": "portable",
-   "viable": 887
+   "viable": 1223
   },
   {
    "family": "restaurant",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 92,
-   "key": "bar",
+   "fit": 93,
+   "key": "coffee_shop",
    "kind": "business",
-   "label": "Bar",
+   "label": "Coffee shop",
    "picked": 21,
    "provinces": [
     "AB",
@@ -1970,101 +2105,73 @@
     "NL",
     "NS",
     "NT",
+    "NU",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "bars",
-   "seen": 1296,
-   "terminal": "portable",
-   "viable": 729
+   "rule": "cafe",
+   "seen": 5270,
+   "terminal": "countertop",
+   "viable": 1090
+  },
+  {
+   "family": "transport",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 88,
+   "key": "limo_service",
+   "kind": "business",
+   "label": "Limo service",
+   "picked": 21,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "taxi",
+   "seen": 247,
+   "terminal": "mobile",
+   "viable": 72
   },
   {
    "family": "retail",
    "first_seen": "2026-10-19T18:44:45Z",
    "fit": 85,
-   "key": "farmers_market",
+   "key": "flea_market",
    "kind": "business",
-   "label": "Farmers market",
+   "label": "Flea market",
    "picked": 21,
    "provinces": [
     "AB",
     "BC",
     "MB",
     "NB",
-    "NL",
     "NS",
-    "NT",
     "ON",
     "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "food_retail",
-   "seen": 562,
-   "terminal": "countertop",
-   "viable": 373
-  },
-  {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:49Z",
-   "fit": 78,
-   "key": "auto_customization",
-   "kind": "business",
-   "label": "Auto customization",
-   "picked": 21,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
     "QC",
     "SK"
    ],
-   "rule": "g_auto",
-   "seen": 239,
-   "terminal": "countertop",
-   "viable": 161
+   "rule": "markets",
+   "seen": 108,
+   "terminal": "mobile",
+   "viable": 49
   },
   {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 88,
-   "key": "physical_therapy",
-   "kind": "business",
-   "label": "Physical therapy",
-   "picked": 20,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "rehab",
-   "seen": 2428,
-   "terminal": "countertop",
-   "viable": 1210
-  },
-  {
-   "family": "trades",
+   "family": "restaurant",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 74,
-   "key": "carpet_store",
+   "fit": 94,
+   "key": "pizza_restaurant",
    "kind": "business",
-   "label": "Carpet store",
+   "label": "Pizza restaurant",
    "picked": 20,
    "provinces": [
     "AB",
@@ -2080,10 +2187,35 @@
     "SK",
     "YT"
    ],
-   "rule": "cleaning",
-   "seen": 869,
-   "terminal": "mobile",
-   "viable": 611
+   "rule": "restaurant",
+   "seen": 4614,
+   "terminal": "portable",
+   "viable": 2165
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 80,
+   "key": "appliance_store",
+   "kind": "business",
+   "label": "Appliance store",
+   "picked": 20,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "home_goods",
+   "seen": 689,
+   "terminal": "countertop",
+   "viable": 539
   },
   {
    "family": "retail",
@@ -2106,9 +2238,9 @@
     "SK"
    ],
    "rule": "fashion",
-   "seen": 419,
+   "seen": 440,
    "terminal": "countertop",
-   "viable": 248
+   "viable": 258
   },
   {
    "family": "other",
@@ -2126,13 +2258,14 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK"
    ],
    "rule": "repair",
-   "seen": 280,
+   "seen": 297,
    "terminal": "countertop",
-   "viable": 181
+   "viable": 195
   },
   {
    "family": "transport",
@@ -2157,57 +2290,9 @@
     "YT"
    ],
    "rule": "taxi",
-   "seen": 257,
+   "seen": 265,
    "terminal": "mobile",
-   "viable": 79
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 88,
-   "key": "limo_service",
-   "kind": "business",
-   "label": "Limo service",
-   "picked": 20,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "taxi",
-   "seen": 230,
-   "terminal": "mobile",
-   "viable": 71
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 85,
-   "key": "flea_market",
-   "kind": "business",
-   "label": "Flea market",
-   "picked": 20,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "markets",
-   "seen": 100,
-   "terminal": "mobile",
-   "viable": 46
+   "viable": 80
   },
   {
    "family": "retail",
@@ -2232,9 +2317,9 @@
     "YT"
    ],
    "rule": "home_goods",
-   "seen": 2355,
+   "seen": 2494,
    "terminal": "countertop",
-   "viable": 1632
+   "viable": 1736
   },
   {
    "family": "restaurant",
@@ -2259,9 +2344,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 1609,
+   "seen": 1684,
    "terminal": "portable",
-   "viable": 1267
+   "viable": 1329
   },
   {
    "family": "automotive",
@@ -2285,43 +2370,18 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 1157,
+   "seen": 1231,
    "terminal": "countertop",
-   "viable": 877
+   "viable": 936
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 80,
-   "key": "appliance_store",
-   "kind": "business",
-   "label": "Appliance store",
-   "picked": 19,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "home_goods",
-   "seen": 652,
-   "terminal": "countertop",
-   "viable": 510
-  },
-  {
-   "family": "restaurant",
+   "family": "other",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 94,
-   "key": "pizza_restaurant",
+   "fit": 60,
+   "key": "travel_and_transportation",
    "kind": "business",
-   "label": "Pizza restaurant",
-   "picked": 18,
+   "label": "Travel and transportation",
+   "picked": 19,
    "provinces": [
     "AB",
     "BC",
@@ -2336,18 +2396,97 @@
     "SK",
     "YT"
    ],
-   "rule": "restaurant",
-   "seen": 4332,
-   "terminal": "portable",
-   "viable": 2021
+   "rule": "g_lodging",
+   "seen": 1080,
+   "terminal": "countertop",
+   "viable": 477
   },
   {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 93,
-   "key": "coffee_shop",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 86,
+   "key": "fashion_boutique",
    "kind": "business",
-   "label": "Coffee shop",
+   "label": "Fashion boutique",
+   "picked": 19,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "fashion",
+   "seen": 728,
+   "terminal": "countertop",
+   "viable": 458
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 72,
+   "key": "campground",
+   "kind": "business",
+   "label": "Campground",
+   "picked": 19,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "lodging",
+   "seen": 353,
+   "terminal": "countertop",
+   "viable": 281
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "equestrian_facility",
+   "kind": "business",
+   "label": "Equestrian facility",
+   "picked": 19,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "golf_ski",
+   "seen": 147,
+   "terminal": "portable",
+   "viable": 125
+  },
+  {
+   "family": "professional",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 25,
+   "key": "professional_service",
+   "kind": "business",
+   "label": "Professional service",
    "picked": 18,
    "provinces": [
     "AB",
@@ -2364,10 +2503,10 @@
     "SK",
     "YT"
    ],
-   "rule": "cafe",
-   "seen": 4932,
+   "rule": "g_professional",
+   "seen": 9231,
    "terminal": "countertop",
-   "viable": 1034
+   "viable": 4135
   },
   {
    "family": "restaurant",
@@ -2391,17 +2530,44 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 1195,
+   "seen": 1280,
    "terminal": "portable",
-   "viable": 929
+   "viable": 1003
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 60,
+   "key": "lodging",
+   "kind": "business",
+   "label": "Lodging",
+   "picked": 18,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "g_lodging",
+   "seen": 1065,
+   "terminal": "countertop",
+   "viable": 582
   },
   {
    "family": "retail",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 86,
-   "key": "fashion_boutique",
+   "fit": 85,
+   "key": "health_food_store",
    "kind": "business",
-   "label": "Fashion boutique",
+   "label": "Health food store",
    "picked": 18,
    "provinces": [
     "AB",
@@ -2416,72 +2582,19 @@
     "SK",
     "YT"
    ],
-   "rule": "fashion",
-   "seen": 695,
+   "rule": "food_retail",
+   "seen": 693,
    "terminal": "countertop",
-   "viable": 440
+   "viable": 376
   },
   {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 72,
-   "key": "campground",
-   "kind": "business",
-   "label": "Campground",
-   "picked": 18,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "lodging",
-   "seen": 342,
-   "terminal": "countertop",
-   "viable": 275
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 78,
-   "key": "equestrian_facility",
-   "kind": "business",
-   "label": "Equestrian facility",
-   "picked": 18,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "golf_ski",
-   "seen": 142,
-   "terminal": "portable",
-   "viable": 120
-  },
-  {
-   "family": "professional",
+   "family": "vet",
    "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 25,
-   "key": "professional_service",
+   "fit": 88,
+   "key": "dog_trainer",
    "kind": "business",
-   "label": "Professional service",
-   "picked": 17,
+   "label": "Dog trainer",
+   "picked": 18,
    "provinces": [
     "AB",
     "BC",
@@ -2489,18 +2602,16 @@
     "NB",
     "NL",
     "NS",
-    "NT",
-    "NU",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "g_professional",
-   "seen": 8714,
-   "terminal": "countertop",
-   "viable": 3918
+   "rule": "pet_services",
+   "seen": 209,
+   "terminal": "portable",
+   "viable": 108
   },
   {
    "family": "salon",
@@ -2524,9 +2635,35 @@
     "YT"
    ],
    "rule": "salon",
-   "seen": 2233,
+   "seen": 2371,
    "terminal": "portable",
-   "viable": 1536
+   "viable": 1636
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 62,
+   "key": "dance_studio",
+   "kind": "business",
+   "label": "Dance studio",
+   "picked": 17,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "lessons",
+   "seen": 1603,
+   "terminal": "countertop",
+   "viable": 1228
   },
   {
    "family": "restaurant",
@@ -2551,17 +2688,17 @@
     "YT"
    ],
    "rule": "bars",
-   "seen": 1003,
+   "seen": 1084,
    "terminal": "portable",
-   "viable": 757
+   "viable": 814
   },
   {
    "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 60,
-   "key": "lodging",
+   "first_seen": "2026-10-19T18:44:47Z",
+   "fit": 38,
+   "key": "preschool",
    "kind": "business",
-   "label": "Lodging",
+   "label": "Preschool",
    "picked": 17,
    "provinces": [
     "AB",
@@ -2577,37 +2714,10 @@
     "SK",
     "YT"
    ],
-   "rule": "g_lodging",
-   "seen": 977,
+   "rule": "child_care",
+   "seen": 689,
    "terminal": "countertop",
-   "viable": 532
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 60,
-   "key": "travel_and_transportation",
-   "kind": "business",
-   "label": "Travel and transportation",
-   "picked": 17,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "g_lodging",
-   "seen": 1022,
-   "terminal": "countertop",
-   "viable": 451
+   "viable": 540
   },
   {
    "family": "wellness",
@@ -2631,35 +2741,9 @@
     "YT"
    ],
    "rule": "eye_ear",
-   "seen": 774,
+   "seen": 823,
    "terminal": "countertop",
-   "viable": 402
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 85,
-   "key": "health_food_store",
-   "kind": "business",
-   "label": "Health food store",
-   "picked": 17,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "food_retail",
-   "seen": 654,
-   "terminal": "countertop",
-   "viable": 357
+   "viable": 429
   },
   {
    "family": "automotive",
@@ -2684,17 +2768,42 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 592,
+   "seen": 629,
    "terminal": "countertop",
-   "viable": 281
+   "viable": 297
   },
   {
-   "family": "vet",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 88,
-   "key": "dog_trainer",
+   "family": "landscaper",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 84,
+   "key": "hardware_home_and_garden_store",
    "kind": "business",
-   "label": "Dog trainer",
+   "label": "Hardware home and garden store",
+   "picked": 17,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "garden_center",
+   "seen": 196,
+   "terminal": "countertop",
+   "viable": 89
+  },
+  {
+   "family": "spa",
+   "first_seen": "2026-10-19T18:44:48Z",
+   "fit": 90,
+   "key": "health_spa",
+   "kind": "business",
+   "label": "Health spa",
    "picked": 17,
    "provinces": [
     "AB",
@@ -2709,18 +2818,45 @@
     "SK",
     "YT"
    ],
-   "rule": "pet_services",
-   "seen": 198,
+   "rule": "spa",
+   "seen": 121,
    "terminal": "portable",
-   "viable": 103
+   "viable": 67
   },
   {
-   "family": "other",
+   "family": "wellness",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 62,
-   "key": "dance_studio",
+   "fit": 55,
+   "key": "counseling",
    "kind": "business",
-   "label": "Dance studio",
+   "label": "Counseling",
+   "picked": 16,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "counselling",
+   "seen": 2652,
+   "terminal": "countertop",
+   "viable": 990
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "burger_restaurant",
+   "kind": "business",
+   "label": "Burger restaurant",
    "picked": 16,
    "provinces": [
     "AB",
@@ -2732,13 +2868,64 @@
     "ON",
     "PE",
     "QC",
+    "SK"
+   ],
+   "rule": "restaurant",
+   "seen": 1395,
+   "terminal": "portable",
+   "viable": 520
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 72,
+   "key": "bridal_shop",
+   "kind": "business",
+   "label": "Bridal shop",
+   "picked": 16,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "photo_events",
+   "seen": 459,
+   "terminal": "mobile",
+   "viable": 332
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "canadian_restaurant",
+   "kind": "business",
+   "label": "Canadian restaurant",
+   "picked": 16,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
     "SK",
     "YT"
    ],
-   "rule": "lessons",
-   "seen": 1501,
-   "terminal": "countertop",
-   "viable": 1153
+   "rule": "restaurant",
+   "seen": 421,
+   "terminal": "portable",
+   "viable": 276
   },
   {
    "family": "retail",
@@ -2763,9 +2950,9 @@
     "YT"
    ],
    "rule": "hobby",
-   "seen": 303,
+   "seen": 323,
    "terminal": "countertop",
-   "viable": 236
+   "viable": 250
   },
   {
    "family": "restaurant",
@@ -2789,9 +2976,9 @@
     "YT"
    ],
    "rule": "cafe",
-   "seen": 288,
+   "seen": 300,
    "terminal": "countertop",
-   "viable": 199
+   "viable": 208
   },
   {
    "family": "restaurant",
@@ -2815,9 +3002,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 287,
+   "seen": 309,
    "terminal": "portable",
-   "viable": 194
+   "viable": 206
   },
   {
    "family": "salon",
@@ -2841,9 +3028,9 @@
     "YT"
    ],
    "rule": "salon",
-   "seen": 638,
+   "seen": 672,
    "terminal": "portable",
-   "viable": 194
+   "viable": 200
   },
   {
    "family": "retail",
@@ -2867,9 +3054,59 @@
     "YT"
    ],
    "rule": "electronics",
-   "seen": 249,
+   "seen": 263,
    "terminal": "countertop",
-   "viable": 185
+   "viable": 195
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "american_restaurant",
+   "kind": "business",
+   "label": "American restaurant",
+   "picked": 16,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "restaurant",
+   "seen": 464,
+   "terminal": "portable",
+   "viable": 178
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 62,
+   "key": "art_school",
+   "kind": "business",
+   "label": "Art school",
+   "picked": 16,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "lessons",
+   "seen": 305,
+   "terminal": "countertop",
+   "viable": 178
   },
   {
    "family": "dental",
@@ -2891,60 +3128,9 @@
     "SK"
    ],
    "rule": "dental",
-   "seen": 187,
+   "seen": 199,
    "terminal": "countertop",
-   "viable": 126
-  },
-  {
-   "family": "landscaper",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 84,
-   "key": "hardware_home_and_garden_store",
-   "kind": "business",
-   "label": "Hardware home and garden store",
-   "picked": 16,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "garden_center",
-   "seen": 184,
-   "terminal": "countertop",
-   "viable": 84
-  },
-  {
-   "family": "spa",
-   "first_seen": "2026-10-19T18:44:48Z",
-   "fit": 90,
-   "key": "health_spa",
-   "kind": "business",
-   "label": "Health spa",
-   "picked": 16,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "spa",
-   "seen": 114,
-   "terminal": "portable",
-   "viable": 64
+   "viable": 133
   },
   {
    "family": "restaurant",
@@ -2965,17 +3151,17 @@
     "SK"
    ],
    "rule": "g_food",
-   "seen": 49,
+   "seen": 51,
    "terminal": "portable",
-   "viable": 33
+   "viable": 34
   },
   {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:47Z",
-   "fit": 38,
-   "key": "preschool",
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 68,
+   "key": "auto_parts_store",
    "kind": "business",
-   "label": "Preschool",
+   "label": "Auto parts store",
    "picked": 15,
    "provinces": [
     "AB",
@@ -2991,18 +3177,46 @@
     "SK",
     "YT"
    ],
-   "rule": "child_care",
-   "seen": 663,
+   "rule": "auto_sales",
+   "seen": 1645,
    "terminal": "countertop",
-   "viable": 520
+   "viable": 1019
   },
   {
-   "family": "restaurant",
+   "family": "other",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "burger_restaurant",
+   "fit": 38,
+   "key": "day_care_preschool",
    "kind": "business",
-   "label": "Burger restaurant",
+   "label": "Day care preschool",
+   "picked": 15,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "child_care",
+   "seen": 966,
+   "terminal": "countertop",
+   "viable": 707
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "bookstore",
+   "kind": "business",
+   "label": "Bookstore",
    "picked": 15,
    "provinces": [
     "AB",
@@ -3014,12 +3228,13 @@
     "ON",
     "PE",
     "QC",
-    "SK"
+    "SK",
+    "YT"
    ],
-   "rule": "restaurant",
-   "seen": 1302,
-   "terminal": "portable",
-   "viable": 479
+   "rule": "hobby",
+   "seen": 1004,
+   "terminal": "countertop",
+   "viable": 568
   },
   {
    "family": "automotive",
@@ -3043,9 +3258,9 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 767,
+   "seen": 816,
    "terminal": "countertop",
-   "viable": 436
+   "viable": 466
   },
   {
    "family": "other",
@@ -3068,9 +3283,9 @@
     "SK"
    ],
    "rule": "cleaners",
-   "seen": 500,
+   "seen": 536,
    "terminal": "countertop",
-   "viable": 345
+   "viable": 369
   },
   {
    "family": "restaurant",
@@ -3095,34 +3310,9 @@
     "YT"
    ],
    "rule": "cafe",
-   "seen": 598,
+   "seen": 635,
    "terminal": "countertop",
-   "viable": 334
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 72,
-   "key": "bridal_shop",
-   "kind": "business",
-   "label": "Bridal shop",
-   "picked": 15,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "photo_events",
-   "seen": 429,
-   "terminal": "mobile",
-   "viable": 313
+   "viable": 346
   },
   {
    "family": "restaurant",
@@ -3147,61 +3337,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 453,
+   "seen": 482,
    "terminal": "portable",
-   "viable": 295
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "canadian_restaurant",
-   "kind": "business",
-   "label": "Canadian restaurant",
-   "picked": 15,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "restaurant",
-   "seen": 392,
-   "terminal": "portable",
-   "viable": 258
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 62,
-   "key": "art_school",
-   "kind": "business",
-   "label": "Art school",
-   "picked": 15,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "lessons",
-   "seen": 292,
-   "terminal": "countertop",
-   "viable": 175
+   "viable": 316
   },
   {
    "family": "wellness",
@@ -3223,9 +3361,9 @@
     "SK"
    ],
    "rule": "eye_ear",
-   "seen": 299,
+   "seen": 323,
    "terminal": "countertop",
-   "viable": 168
+   "viable": 171
   },
   {
    "family": "retail",
@@ -3249,9 +3387,9 @@
     "YT"
    ],
    "rule": "sporting",
-   "seen": 258,
+   "seen": 269,
    "terminal": "countertop",
-   "viable": 162
+   "viable": 167
   },
   {
    "family": "restaurant",
@@ -3274,9 +3412,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 189,
+   "seen": 206,
    "terminal": "portable",
-   "viable": 121
+   "viable": 126
   },
   {
    "family": "salon",
@@ -3299,7 +3437,7 @@
     "SK"
    ],
    "rule": "salon",
-   "seen": 182,
+   "seen": 190,
    "terminal": "portable",
    "viable": 86
   },
@@ -3324,9 +3462,9 @@
     "YT"
    ],
    "rule": "cafe",
-   "seen": 124,
+   "seen": 133,
    "terminal": "countertop",
-   "viable": 57
+   "viable": 58
   },
   {
    "family": "restaurant",
@@ -3347,9 +3485,37 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 51,
+   "seen": 54,
    "terminal": "portable",
    "viable": 32
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 76,
+   "key": "shopping",
+   "kind": "business",
+   "label": "Shopping",
+   "picked": 14,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "retail_generic",
+   "seen": 4513,
+   "terminal": "countertop",
+   "viable": 3068
   },
   {
    "family": "wellness",
@@ -3373,170 +3539,9 @@
     "YT"
    ],
    "rule": "medical_clinic",
-   "seen": 1913,
+   "seen": 2016,
    "terminal": "countertop",
-   "viable": 1216
-  },
-  {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 68,
-   "key": "auto_parts_store",
-   "kind": "business",
-   "label": "Auto parts store",
-   "picked": 14,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "auto_sales",
-   "seen": 1554,
-   "terminal": "countertop",
-   "viable": 955
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 55,
-   "key": "counseling",
-   "kind": "business",
-   "label": "Counseling",
-   "picked": 14,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "counselling",
-   "seen": 2515,
-   "terminal": "countertop",
-   "viable": 937
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 38,
-   "key": "day_care_preschool",
-   "kind": "business",
-   "label": "Day care preschool",
-   "picked": 14,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "child_care",
-   "seen": 930,
-   "terminal": "countertop",
-   "viable": 675
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "bookstore",
-   "kind": "business",
-   "label": "Bookstore",
-   "picked": 14,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "hobby",
-   "seen": 939,
-   "terminal": "countertop",
-   "viable": 529
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 76,
-   "key": "shopping",
-   "kind": "business",
-   "label": "Shopping",
-   "picked": 13,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "retail_generic",
-   "seen": 4261,
-   "terminal": "countertop",
-   "viable": 2891
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "american_restaurant",
-   "kind": "business",
-   "label": "American restaurant",
-   "picked": 13,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "restaurant",
-   "seen": 447,
-   "terminal": "portable",
-   "viable": 170
+   "viable": 1297
   },
   {
    "family": "restaurant",
@@ -3545,7 +3550,7 @@
    "key": "chocolatier",
    "kind": "business",
    "label": "Chocolatier",
-   "picked": 13,
+   "picked": 14,
    "provinces": [
     "AB",
     "BC",
@@ -3559,9 +3564,9 @@
     "SK"
    ],
    "rule": "cafe",
-   "seen": 355,
+   "seen": 377,
    "terminal": "countertop",
-   "viable": 150
+   "viable": 153
   },
   {
    "family": "restaurant",
@@ -3570,7 +3575,7 @@
    "key": "food_service",
    "kind": "business",
    "label": "Food service",
-   "picked": 13,
+   "picked": 14,
    "provinces": [
     "AB",
     "BC",
@@ -3583,9 +3588,112 @@
     "SK"
    ],
    "rule": "g_food",
-   "seen": 113,
+   "seen": 122,
    "terminal": "portable",
-   "viable": 94
+   "viable": 98
+  },
+  {
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 90,
+   "key": "tire_dealer_and_repair",
+   "kind": "business",
+   "label": "Tire dealer and repair",
+   "picked": 13,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "auto_service",
+   "seen": 1032,
+   "terminal": "countertop",
+   "viable": 456
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 22,
+   "key": "farm",
+   "kind": "business",
+   "label": "Farm",
+   "picked": 13,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "b2b",
+   "seen": 669,
+   "terminal": "countertop",
+   "viable": 442
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 82,
+   "key": "fitness_trainer",
+   "kind": "business",
+   "label": "Fitness trainer",
+   "picked": 13,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "fitness",
+   "seen": 788,
+   "terminal": "countertop",
+   "viable": 378
+  },
+  {
+   "family": "salon",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 90,
+   "key": "tattoo",
+   "kind": "business",
+   "label": "Tattoo",
+   "picked": 13,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "SK"
+   ],
+   "rule": "tattoo",
+   "seen": 107,
+   "terminal": "portable",
+   "viable": 89
   },
   {
    "family": "retail",
@@ -3609,17 +3717,42 @@
     "YT"
    ],
    "rule": "food_retail",
-   "seen": 67,
+   "seen": 71,
    "terminal": "countertop",
-   "viable": 47
+   "viable": 50
+  },
+  {
+   "family": "vet",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 80,
+   "key": "pet_breeder",
+   "kind": "business",
+   "label": "Pet breeder",
+   "picked": 13,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "g_pets",
+   "seen": 129,
+   "terminal": "countertop",
+   "viable": 21
   },
   {
    "family": "other",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 22,
-   "key": "farm",
+   "fit": 55,
+   "key": "rental_service",
    "kind": "business",
-   "label": "Farm",
+   "label": "Rental service",
    "picked": 12,
    "provinces": [
     "AB",
@@ -3635,35 +3768,10 @@
     "SK",
     "YT"
    ],
-   "rule": "b2b",
-   "seen": 649,
+   "rule": "g_services",
+   "seen": 1061,
    "terminal": "countertop",
-   "viable": 431
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 82,
-   "key": "fitness_trainer",
-   "kind": "business",
-   "label": "Fitness trainer",
-   "picked": 12,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "fitness",
-   "seen": 744,
-   "terminal": "countertop",
-   "viable": 354
+   "viable": 669
   },
   {
    "family": "landscaper",
@@ -3686,9 +3794,9 @@
     "SK"
    ],
    "rule": "landscaping",
-   "seen": 352,
+   "seen": 367,
    "terminal": "mobile",
-   "viable": 271
+   "viable": 285
   },
   {
    "family": "restaurant",
@@ -3712,9 +3820,35 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 362,
+   "seen": 380,
    "terminal": "portable",
-   "viable": 264
+   "viable": 272
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "barbecue_restaurant",
+   "kind": "business",
+   "label": "Barbecue restaurant",
+   "picked": 12,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "restaurant",
+   "seen": 531,
+   "terminal": "portable",
+   "viable": 270
   },
   {
    "family": "other",
@@ -3738,9 +3872,30 @@
     "YT"
    ],
    "rule": "entertainment",
-   "seen": 196,
+   "seen": 205,
    "terminal": "portable",
-   "viable": 150
+   "viable": 158
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T19:05:55Z",
+   "fit": 85,
+   "key": "aquatic_pet_store",
+   "kind": "business",
+   "label": "Aquatic pet store",
+   "picked": 12,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON"
+   ],
+   "rule": "pet_store",
+   "seen": 48,
+   "terminal": "countertop",
+   "viable": 33
   },
   {
    "family": "vet",
@@ -3765,12 +3920,34 @@
    "viable": 22
   },
   {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 55,
-   "key": "rental_service",
+   "family": "trades",
+   "first_seen": "2026-10-19T19:05:52Z",
+   "fit": 70,
+   "key": "no_category_g_home",
    "kind": "business",
-   "label": "Rental service",
+   "label": "No category, the name suggests: Home services (general)",
+   "picked": 12,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "g_home",
+   "seen": 27,
+   "terminal": "mobile",
+   "viable": 18
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 76,
+   "key": "home_service",
+   "kind": "business",
+   "label": "Home service",
    "picked": 11,
    "provinces": [
     "AB",
@@ -3779,17 +3956,17 @@
     "NB",
     "NL",
     "NS",
-    "NT",
+    "NU",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "g_services",
-   "seen": 1002,
-   "terminal": "countertop",
-   "viable": 633
+   "rule": "trades",
+   "seen": 2890,
+   "terminal": "mobile",
+   "viable": 2139
   },
   {
    "family": "wellness",
@@ -3813,9 +3990,37 @@
     "YT"
    ],
    "rule": "sports_club",
-   "seen": 996,
+   "seen": 1045,
    "terminal": "countertop",
-   "viable": 605
+   "viable": 636
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 80,
+   "key": "hardware_store",
+   "kind": "business",
+   "label": "Hardware store",
+   "picked": 11,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "home_goods",
+   "seen": 1202,
+   "terminal": "countertop",
+   "viable": 564
   },
   {
    "family": "other",
@@ -3840,9 +4045,9 @@
     "YT"
    ],
    "rule": "g_services",
-   "seen": 659,
+   "seen": 686,
    "terminal": "countertop",
-   "viable": 495
+   "viable": 511
   },
   {
    "family": "transport",
@@ -3859,6 +4064,7 @@
     "NB",
     "NL",
     "NS",
+    "NU",
     "ON",
     "PE",
     "QC",
@@ -3866,17 +4072,17 @@
     "YT"
    ],
    "rule": "courier",
-   "seen": 999,
+   "seen": 1061,
    "terminal": "mobile",
-   "viable": 477
+   "viable": 505
   },
   {
    "family": "restaurant",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "barbecue_restaurant",
+   "fit": 92,
+   "key": "cocktail_bar",
    "kind": "business",
-   "label": "Barbecue restaurant",
+   "label": "Cocktail bar",
    "picked": 11,
    "provinces": [
     "AB",
@@ -3891,10 +4097,59 @@
     "SK",
     "YT"
    ],
-   "rule": "restaurant",
-   "seen": 501,
+   "rule": "bars",
+   "seen": 478,
    "terminal": "portable",
-   "viable": 258
+   "viable": 367
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 80,
+   "key": "appliance_repair_service",
+   "kind": "business",
+   "label": "Appliance repair service",
+   "picked": 11,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "repair",
+   "seen": 300,
+   "terminal": "countertop",
+   "viable": 204
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 80,
+   "key": "boxing_class",
+   "kind": "business",
+   "label": "Boxing class",
+   "picked": 11,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "martial_arts",
+   "seen": 167,
+   "terminal": "countertop",
+   "viable": 116
   },
   {
    "family": "automotive",
@@ -3916,17 +4171,17 @@
     "SK"
    ],
    "rule": "g_auto",
-   "seen": 158,
+   "seen": 166,
    "terminal": "countertop",
-   "viable": 109
+   "viable": 114
   },
   {
-   "family": "salon",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 90,
-   "key": "tattoo",
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 72,
+   "key": "dermatology",
    "kind": "business",
-   "label": "Tattoo",
+   "label": "Dermatology",
    "picked": 11,
    "provinces": [
     "AB",
@@ -3936,13 +4191,59 @@
     "NL",
     "NS",
     "ON",
-    "PE",
+    "QC",
     "SK"
    ],
-   "rule": "tattoo",
-   "seen": 104,
-   "terminal": "portable",
-   "viable": 87
+   "rule": "cosmetic_med",
+   "seen": 182,
+   "terminal": "countertop",
+   "viable": 106
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "laundry_service",
+   "kind": "business",
+   "label": "Laundry service",
+   "picked": 11,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "cleaners",
+   "seen": 136,
+   "terminal": "countertop",
+   "viable": 88
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 88,
+   "key": "no_category_rehab",
+   "kind": "business",
+   "label": "No category, the name suggests: Physio, chiro and rehab",
+   "picked": 11,
+   "provinces": [
+    "AB",
+    "BC",
+    "NB",
+    "NL",
+    "NS",
+    "ON"
+   ],
+   "rule": "rehab",
+   "seen": 92,
+   "terminal": "countertop",
+   "viable": 54
   },
   {
    "family": "retail",
@@ -3963,61 +4264,46 @@
     "SK"
    ],
    "rule": "markets",
-   "seen": 72,
+   "seen": 78,
    "terminal": "mobile",
-   "viable": 38
+   "viable": 39
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T19:05:55Z",
-   "fit": 85,
-   "key": "aquatic_pet_store",
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 82,
+   "key": "sport_or_fitness_facility",
    "kind": "business",
-   "label": "Aquatic pet store",
-   "picked": 11,
+   "label": "Sport or fitness facility",
+   "picked": 10,
    "provinces": [
     "AB",
     "BC",
     "MB",
     "NB",
+    "NL",
     "NS",
-    "ON"
-   ],
-   "rule": "pet_store",
-   "seen": 45,
-   "terminal": "countertop",
-   "viable": 32
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T19:05:52Z",
-   "fit": 70,
-   "key": "no_category_g_home",
-   "kind": "business",
-   "label": "No category, the name suggests: Home services (general)",
-   "picked": 11,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NS",
+    "NT",
+    "NU",
     "ON",
+    "PE",
     "QC",
-    "SK"
+    "SK",
+    "YT"
    ],
-   "rule": "g_home",
-   "seen": 24,
-   "terminal": "mobile",
-   "viable": 17
+   "rule": "fitness",
+   "seen": 866,
+   "terminal": "countertop",
+   "viable": 574
   },
   {
-   "family": "vet",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 80,
-   "key": "pet_breeder",
+   "family": "salon",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 91,
+   "key": "skin_care_and_makeup",
    "kind": "business",
-   "label": "Pet breeder",
-   "picked": 11,
+   "label": "Skin care and makeup",
+   "picked": 10,
    "provinces": [
     "AB",
     "BC",
@@ -4030,18 +4316,69 @@
     "QC",
     "SK"
    ],
-   "rule": "g_pets",
-   "seen": 115,
-   "terminal": "countertop",
-   "viable": 17
+   "rule": "salon",
+   "seen": 801,
+   "terminal": "portable",
+   "viable": 528
   },
   {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 90,
-   "key": "tire_dealer_and_repair",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 85,
+   "key": "specialty_foods_store",
    "kind": "business",
-   "label": "Tire dealer and repair",
+   "label": "Specialty foods store",
+   "picked": 10,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "food_retail",
+   "seen": 722,
+   "terminal": "countertop",
+   "viable": 482
+  },
+  {
+   "family": "salon",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 91,
+   "key": "hair_removal",
+   "kind": "business",
+   "label": "Hair removal",
+   "picked": 10,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "salon",
+   "seen": 252,
+   "terminal": "portable",
+   "viable": 195
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 58,
+   "key": "abuse_and_addiction_treatment_center",
+   "kind": "business",
+   "label": "Abuse and addiction treatment center",
    "picked": 10,
    "provinces": [
     "AB",
@@ -4057,68 +4394,19 @@
     "SK",
     "YT"
    ],
-   "rule": "auto_service",
-   "seen": 970,
+   "rule": "g_health",
+   "seen": 250,
    "terminal": "countertop",
-   "viable": 420
+   "viable": 157
   },
   {
    "family": "wellness",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 72,
-   "key": "dermatology",
+   "fit": 60,
+   "key": "tennis_court",
    "kind": "business",
-   "label": "Dermatology",
+   "label": "Tennis court",
    "picked": 10,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "cosmetic_med",
-   "seen": 171,
-   "terminal": "countertop",
-   "viable": 100
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "laundry_service",
-   "kind": "business",
-   "label": "Laundry service",
-   "picked": 10,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "cleaners",
-   "seen": 126,
-   "terminal": "countertop",
-   "viable": 83
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 76,
-   "key": "home_service",
-   "kind": "business",
-   "label": "Home service",
-   "picked": 9,
    "provinces": [
     "AB",
     "BC",
@@ -4129,13 +4417,12 @@
     "ON",
     "PE",
     "QC",
-    "SK",
-    "YT"
+    "SK"
    ],
-   "rule": "trades",
-   "seen": 2750,
-   "terminal": "mobile",
-   "viable": 2035
+   "rule": "sports_club",
+   "seen": 209,
+   "terminal": "countertop",
+   "viable": 143
   },
   {
    "family": "retail",
@@ -4159,9 +4446,37 @@
     "YT"
    ],
    "rule": "fashion",
-   "seen": 2126,
+   "seen": 2260,
    "terminal": "countertop",
-   "viable": 1185
+   "viable": 1259
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 58,
+   "key": "outpatient_care_facility",
+   "kind": "business",
+   "label": "Outpatient care facility",
+   "picked": 9,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "g_health",
+   "seen": 1568,
+   "terminal": "countertop",
+   "viable": 1184
   },
   {
    "family": "trades",
@@ -4186,9 +4501,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 1225,
+   "seen": 1297,
    "terminal": "mobile",
-   "viable": 770
+   "viable": 817
   },
   {
    "family": "wellness",
@@ -4213,116 +4528,9 @@
     "YT"
    ],
    "rule": "fitness",
-   "seen": 903,
+   "seen": 953,
    "terminal": "countertop",
-   "viable": 544
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 82,
-   "key": "sport_or_fitness_facility",
-   "kind": "business",
-   "label": "Sport or fitness facility",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "fitness",
-   "seen": 814,
-   "terminal": "countertop",
-   "viable": 538
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 80,
-   "key": "hardware_store",
-   "kind": "business",
-   "label": "Hardware store",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "home_goods",
-   "seen": 1133,
-   "terminal": "countertop",
-   "viable": 531
-  },
-  {
-   "family": "salon",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 91,
-   "key": "skin_care_and_makeup",
-   "kind": "business",
-   "label": "Skin care and makeup",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "salon",
-   "seen": 756,
-   "terminal": "portable",
-   "viable": 499
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 85,
-   "key": "specialty_foods_store",
-   "kind": "business",
-   "label": "Specialty foods store",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "food_retail",
-   "seen": 669,
-   "terminal": "countertop",
-   "viable": 442
+   "viable": 571
   },
   {
    "family": "trades",
@@ -4345,9 +4553,9 @@
     "YT"
    ],
    "rule": "cleaning",
-   "seen": 474,
+   "seen": 512,
    "terminal": "mobile",
-   "viable": 427
+   "viable": 464
   },
   {
    "family": "restaurant",
@@ -4371,9 +4579,9 @@
     "YT"
    ],
    "rule": "cafe",
-   "seen": 771,
+   "seen": 815,
    "terminal": "countertop",
-   "viable": 364
+   "viable": 381
   },
   {
    "family": "restaurant",
@@ -4398,17 +4606,17 @@
     "YT"
    ],
    "rule": "bars",
-   "seen": 511,
+   "seen": 533,
    "terminal": "portable",
-   "viable": 326
+   "viable": 343
   },
   {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 58,
-   "key": "abuse_and_addiction_treatment_center",
+   "family": "dental",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 90,
+   "key": "orthodontics",
    "kind": "business",
-   "label": "Abuse and addiction treatment center",
+   "label": "Orthodontics",
    "picked": 9,
    "provinces": [
     "AB",
@@ -4417,17 +4625,16 @@
     "NB",
     "NL",
     "NS",
-    "NT",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "g_health",
-   "seen": 238,
+   "rule": "dental",
+   "seen": 291,
    "terminal": "countertop",
-   "viable": 152
+   "viable": 197
   },
   {
    "family": "other",
@@ -4453,17 +4660,17 @@
     "YT"
    ],
    "rule": "lodging",
-   "seen": 213,
+   "seen": 223,
    "terminal": "countertop",
-   "viable": 148
+   "viable": 155
   },
   {
    "family": "wellness",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 60,
-   "key": "tennis_court",
+   "fit": 66,
+   "key": "amateur_sport_team",
    "kind": "business",
-   "label": "Tennis court",
+   "label": "Amateur sport team",
    "picked": 9,
    "provinces": [
     "AB",
@@ -4477,10 +4684,10 @@
     "QC",
     "SK"
    ],
-   "rule": "sports_club",
-   "seen": 195,
+   "rule": "g_sport",
+   "seen": 221,
    "terminal": "countertop",
-   "viable": 136
+   "viable": 143
   },
   {
    "family": "other",
@@ -4502,33 +4709,9 @@
     "SK"
    ],
    "rule": "golf_ski",
-   "seen": 165,
+   "seen": 171,
    "terminal": "portable",
-   "viable": 114
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 80,
-   "key": "boxing_class",
-   "kind": "business",
-   "label": "Boxing class",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "martial_arts",
-   "seen": 157,
-   "terminal": "countertop",
-   "viable": 111
+   "viable": 117
   },
   {
    "family": "other",
@@ -4551,9 +4734,9 @@
     "YT"
    ],
    "rule": "golf_ski",
-   "seen": 70,
+   "seen": 72,
    "terminal": "portable",
-   "viable": 57
+   "viable": 58
   },
   {
    "family": "wellness",
@@ -4576,30 +4759,9 @@
     "SK"
    ],
    "rule": "fitness",
-   "seen": 91,
+   "seen": 95,
    "terminal": "countertop",
-   "viable": 49
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 88,
-   "key": "no_category_rehab",
-   "kind": "business",
-   "label": "No category, the name suggests: Physio, chiro and rehab",
-   "picked": 9,
-   "provinces": [
-    "AB",
-    "BC",
-    "NB",
-    "NL",
-    "NS",
-    "ON"
-   ],
-   "rule": "rehab",
-   "seen": 83,
-   "terminal": "countertop",
-   "viable": 48
+   "viable": 50
   },
   {
    "family": "restaurant",
@@ -4622,17 +4784,66 @@
     "SK"
    ],
    "rule": "bars",
-   "seen": 100,
+   "seen": 107,
    "terminal": "portable",
-   "viable": 42
+   "viable": 44
   },
   {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 58,
-   "key": "outpatient_care_facility",
+   "family": "vet",
+   "first_seen": "2026-10-19T19:05:58Z",
+   "fit": 80,
+   "key": "no_category_g_pets",
    "kind": "business",
-   "label": "Outpatient care facility",
+   "label": "No category, the name suggests: Pets (general)",
+   "picked": 9,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "g_pets",
+   "seen": 64,
+   "terminal": "countertop",
+   "viable": 30
+  },
+  {
+   "family": "salon",
+   "first_seen": "2026-10-19T19:05:52Z",
+   "fit": 90,
+   "key": "no_category_tattoo",
+   "kind": "business",
+   "label": "No category, the name suggests: Tattoo and piercing",
+   "picked": 9,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "tattoo",
+   "seen": 52,
+   "terminal": "portable",
+   "viable": 15
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "indian_restaurant",
+   "kind": "business",
+   "label": "Indian restaurant",
    "picked": 8,
    "provinces": [
     "AB",
@@ -4641,18 +4852,16 @@
     "NB",
     "NL",
     "NS",
-    "NT",
-    "NU",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "g_health",
-   "seen": 1477,
-   "terminal": "countertop",
-   "viable": 1113
+   "rule": "restaurant",
+   "seen": 1442,
+   "terminal": "portable",
+   "viable": 1142
   },
   {
    "family": "restaurant",
@@ -4678,9 +4887,36 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 3863,
+   "seen": 4108,
    "terminal": "portable",
-   "viable": 567
+   "viable": 601
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 84,
+   "key": "second_hand_store",
+   "kind": "business",
+   "label": "Second hand store",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "hobby",
+   "seen": 945,
+   "terminal": "countertop",
+   "viable": 570
   },
   {
    "family": "trades",
@@ -4704,35 +4940,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 614,
+   "seen": 652,
    "terminal": "mobile",
-   "viable": 424
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 92,
-   "key": "cocktail_bar",
-   "kind": "business",
-   "label": "Cocktail bar",
-   "picked": 8,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "bars",
-   "seen": 447,
-   "terminal": "portable",
-   "viable": 344
+   "viable": 449
   },
   {
    "family": "retail",
@@ -4756,9 +4966,85 @@
     "YT"
    ],
    "rule": "pharmacy",
-   "seen": 506,
+   "seen": 539,
    "terminal": "countertop",
-   "viable": 335
+   "viable": 353
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 80,
+   "key": "home_goods_store",
+   "kind": "business",
+   "label": "Home goods store",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "home_goods",
+   "seen": 575,
+   "terminal": "countertop",
+   "viable": 350
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 92,
+   "key": "sports_bar",
+   "kind": "business",
+   "label": "Sports bar",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "bars",
+   "seen": 571,
+   "terminal": "portable",
+   "viable": 324
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 94,
+   "key": "breakfast_and_brunch_restaurant",
+   "kind": "business",
+   "label": "Breakfast and brunch restaurant",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "restaurant",
+   "seen": 625,
+   "terminal": "portable",
+   "viable": 304
   },
   {
    "family": "other",
@@ -4784,17 +5070,43 @@
     "YT"
    ],
    "rule": "culture",
-   "seen": 356,
+   "seen": 373,
    "terminal": "portable",
-   "viable": 287
+   "viable": 300
   },
   {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 80,
-   "key": "appliance_repair_service",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 86,
+   "key": "fashion_accessories_store",
    "kind": "business",
-   "label": "Appliance repair service",
+   "label": "Fashion accessories store",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "fashion",
+   "seen": 462,
+   "terminal": "countertop",
+   "viable": 271
+  },
+  {
+   "family": "professional",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 46,
+   "key": "tax_service",
+   "kind": "business",
+   "label": "Tax service",
    "picked": 8,
    "provinces": [
     "AB",
@@ -4808,10 +5120,10 @@
     "QC",
     "SK"
    ],
-   "rule": "repair",
-   "seen": 287,
+   "rule": "tax_notary",
+   "seen": 606,
    "terminal": "countertop",
-   "viable": 194
+   "viable": 259
   },
   {
    "family": "wellness",
@@ -4836,60 +5148,9 @@
     "YT"
    ],
    "rule": "cosmetic_med",
-   "seen": 295,
+   "seen": 314,
    "terminal": "countertop",
-   "viable": 187
-  },
-  {
-   "family": "dental",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 90,
-   "key": "orthodontics",
-   "kind": "business",
-   "label": "Orthodontics",
-   "picked": 8,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "dental",
-   "seen": 271,
-   "terminal": "countertop",
-   "viable": 185
-  },
-  {
-   "family": "salon",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 91,
-   "key": "hair_removal",
-   "kind": "business",
-   "label": "Hair removal",
-   "picked": 8,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "salon",
-   "seen": 235,
-   "terminal": "portable",
-   "viable": 182
+   "viable": 195
   },
   {
    "family": "restaurant",
@@ -4911,17 +5172,17 @@
     "QC"
    ],
    "rule": "bars",
-   "seen": 166,
+   "seen": 181,
    "terminal": "portable",
-   "viable": 136
+   "viable": 149
   },
   {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 66,
-   "key": "amateur_sport_team",
+   "family": "landscaper",
+   "first_seen": "2026-10-19T19:05:41Z",
+   "fit": 78,
+   "key": "no_category_landscaping",
    "kind": "business",
-   "label": "Amateur sport team",
+   "label": "No category, the name suggests: Landscaping and outdoor services",
    "picked": 8,
    "provinces": [
     "AB",
@@ -4935,10 +5196,10 @@
     "QC",
     "SK"
    ],
-   "rule": "g_sport",
-   "seen": 211,
-   "terminal": "countertop",
-   "viable": 134
+   "rule": "landscaping",
+   "seen": 157,
+   "terminal": "mobile",
+   "viable": 140
   },
   {
    "family": "retail",
@@ -4962,17 +5223,44 @@
     "YT"
    ],
    "rule": "food_retail",
-   "seen": 190,
+   "seen": 200,
    "terminal": "countertop",
-   "viable": 119
+   "viable": 126
   },
   {
-   "family": "salon",
-   "first_seen": "2026-10-19T19:05:52Z",
-   "fit": 90,
-   "key": "no_category_tattoo",
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:47Z",
+   "fit": 70,
+   "key": "amusement_park",
    "kind": "business",
-   "label": "No category, the name suggests: Tattoo and piercing",
+   "label": "Amusement park",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "entertainment",
+   "seen": 202,
+   "terminal": "portable",
+   "viable": 124
+  },
+  {
+   "family": "spa",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 90,
+   "key": "no_category_spa",
+   "kind": "business",
+   "label": "No category, the name suggests: Spas and massage",
    "picked": 8,
    "provinces": [
     "AB",
@@ -4982,23 +5270,46 @@
     "NL",
     "NS",
     "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "spa",
+   "seen": 75,
+   "terminal": "portable",
+   "viable": 60
+  },
+  {
+   "family": "dental",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 90,
+   "key": "endodontics",
+   "kind": "business",
+   "label": "Endodontics",
+   "picked": 8,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
     "PE",
     "QC",
     "SK"
    ],
-   "rule": "tattoo",
-   "seen": 49,
-   "terminal": "portable",
-   "viable": 13
+   "rule": "dental",
+   "seen": 67,
+   "terminal": "countertop",
+   "viable": 46
   },
   {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "indian_restaurant",
+   "family": "retail",
+   "first_seen": "2026-10-19T19:05:44Z",
+   "fit": 86,
+   "key": "clothing_company",
    "kind": "business",
-   "label": "Indian restaurant",
-   "picked": 7,
+   "label": "Clothing company",
+   "picked": 8,
    "provinces": [
     "AB",
     "BC",
@@ -5012,10 +5323,38 @@
     "SK",
     "YT"
    ],
+   "rule": "fashion",
+   "seen": 75,
+   "terminal": "countertop",
+   "viable": 35
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 94,
+   "key": "restaurant",
+   "kind": "business",
+   "label": "Restaurant",
+   "picked": 7,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
    "rule": "restaurant",
-   "seen": 1347,
+   "seen": 4560,
    "terminal": "portable",
-   "viable": 1068
+   "viable": 2763
   },
   {
    "family": "trades",
@@ -5038,17 +5377,17 @@
     "SK"
    ],
    "rule": "trades",
-   "seen": 851,
+   "seen": 912,
    "terminal": "mobile",
-   "viable": 740
+   "viable": 797
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 84,
-   "key": "second_hand_store",
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 42,
+   "key": "travel_agent",
    "kind": "business",
-   "label": "Second hand store",
+   "label": "Travel agent",
    "picked": 7,
    "provinces": [
     "AB",
@@ -5057,17 +5396,16 @@
     "NB",
     "NL",
     "NS",
-    "NT",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "hobby",
-   "seen": 896,
+   "rule": "travel",
+   "seen": 727,
    "terminal": "countertop",
-   "viable": 542
+   "viable": 630
   },
   {
    "family": "retail",
@@ -5090,9 +5428,9 @@
     "SK"
    ],
    "rule": "pharmacy",
-   "seen": 934,
+   "seen": 986,
    "terminal": "countertop",
-   "viable": 503
+   "viable": 535
   },
   {
    "family": "wellness",
@@ -5115,9 +5453,35 @@
     "SK"
    ],
    "rule": "medical_clinic",
-   "seen": 612,
+   "seen": 641,
    "terminal": "countertop",
-   "viable": 400
+   "viable": 417
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 62,
+   "key": "dance_club",
+   "kind": "business",
+   "label": "Dance club",
+   "picked": 7,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "g_arts",
+   "seen": 702,
+   "terminal": "portable",
+   "viable": 385
   },
   {
    "family": "restaurant",
@@ -5141,136 +5505,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 475,
+   "seen": 511,
    "terminal": "portable",
-   "viable": 328
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 80,
-   "key": "home_goods_store",
-   "kind": "business",
-   "label": "Home goods store",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "home_goods",
-   "seen": 540,
-   "terminal": "countertop",
-   "viable": 327
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 92,
-   "key": "sports_bar",
-   "kind": "business",
-   "label": "Sports bar",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "bars",
-   "seen": 537,
-   "terminal": "portable",
-   "viable": 306
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 94,
-   "key": "breakfast_and_brunch_restaurant",
-   "kind": "business",
-   "label": "Breakfast and brunch restaurant",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "restaurant",
-   "seen": 584,
-   "terminal": "portable",
-   "viable": 283
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 86,
-   "key": "fashion_accessories_store",
-   "kind": "business",
-   "label": "Fashion accessories store",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "fashion",
-   "seen": 436,
-   "terminal": "countertop",
-   "viable": 257
-  },
-  {
-   "family": "professional",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 46,
-   "key": "tax_service",
-   "kind": "business",
-   "label": "Tax service",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "tax_notary",
-   "seen": 576,
-   "terminal": "countertop",
-   "viable": 242
+   "viable": 354
   },
   {
    "family": "professional",
@@ -5292,9 +5529,35 @@
     "SK"
    ],
    "rule": "tax_notary",
-   "seen": 389,
+   "seen": 408,
    "terminal": "countertop",
-   "viable": 241
+   "viable": 246
+  },
+  {
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 90,
+   "key": "garage_door_service",
+   "kind": "business",
+   "label": "Garage door service",
+   "picked": 7,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "auto_service",
+   "seen": 299,
+   "terminal": "countertop",
+   "viable": 202
   },
   {
    "family": "wellness",
@@ -5318,17 +5581,17 @@
     "YT"
    ],
    "rule": "rehab",
-   "seen": 204,
+   "seen": 215,
    "terminal": "countertop",
-   "viable": 144
+   "viable": 153
   },
   {
-   "family": "landscaper",
-   "first_seen": "2026-10-19T19:05:41Z",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:46Z",
    "fit": 78,
-   "key": "no_category_landscaping",
+   "key": "audio_visual_equipment_store",
    "kind": "business",
-   "label": "No category, the name suggests: Landscaping and outdoor services",
+   "label": "Audio visual equipment store",
    "picked": 7,
    "provinces": [
     "AB",
@@ -5337,50 +5600,24 @@
     "NB",
     "NL",
     "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "landscaping",
-   "seen": 147,
-   "terminal": "mobile",
-   "viable": 131
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:47Z",
-   "fit": 70,
-   "key": "amusement_park",
-   "kind": "business",
-   "label": "Amusement park",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "entertainment",
-   "seen": 190,
-   "terminal": "portable",
-   "viable": 117
+   "rule": "electronics",
+   "seen": 132,
+   "terminal": "countertop",
+   "viable": 101
   },
   {
-   "family": "spa",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 90,
-   "key": "no_category_spa",
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:48Z",
+   "fit": 84,
+   "key": "hunting_and_fishing_store",
    "kind": "business",
-   "label": "No category, the name suggests: Spas and massage",
+   "label": "Hunting and fishing store",
    "picked": 7,
    "provinces": [
     "AB",
@@ -5390,13 +5627,39 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
-    "SK"
+    "SK",
+    "YT"
    ],
-   "rule": "spa",
-   "seen": 72,
+   "rule": "sporting",
+   "seen": 110,
+   "terminal": "countertop",
+   "viable": 89
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "boat_tour",
+   "kind": "business",
+   "label": "Boat tour",
+   "picked": 7,
+   "provinces": [
+    "AB",
+    "BC",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "YT"
+   ],
+   "rule": "golf_ski",
+   "seen": 85,
    "terminal": "portable",
-   "viable": 58
+   "viable": 56
   },
   {
    "family": "transport",
@@ -5416,7 +5679,7 @@
     "SK"
    ],
    "rule": "rentals_auto",
-   "seen": 74,
+   "seen": 76,
    "terminal": "countertop",
    "viable": 50
   },
@@ -5440,7 +5703,7 @@
     "SK"
    ],
    "rule": "pet_services",
-   "seen": 71,
+   "seen": 73,
    "terminal": "portable",
    "viable": 42
   },
@@ -5461,7 +5724,7 @@
     "SK"
    ],
    "rule": "garden_center",
-   "seen": 59,
+   "seen": 63,
    "terminal": "countertop",
    "viable": 41
   },
@@ -5484,35 +5747,9 @@
     "QC"
    ],
    "rule": "dental",
-   "seen": 48,
+   "seen": 50,
    "terminal": "countertop",
-   "viable": 40
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T19:05:44Z",
-   "fit": 86,
-   "key": "clothing_company",
-   "kind": "business",
-   "label": "Clothing company",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "fashion",
-   "seen": 73,
-   "terminal": "countertop",
-   "viable": 34
+   "viable": 41
   },
   {
    "family": "retail",
@@ -5529,36 +5766,13 @@
     "NB",
     "NS",
     "ON",
+    "PE",
     "QC"
    ],
    "rule": "fashion",
-   "seen": 42,
+   "seen": 45,
    "terminal": "countertop",
    "viable": 30
-  },
-  {
-   "family": "vet",
-   "first_seen": "2026-10-19T19:05:58Z",
-   "fit": 80,
-   "key": "no_category_g_pets",
-   "kind": "business",
-   "label": "No category, the name suggests: Pets (general)",
-   "picked": 7,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "g_pets",
-   "seen": 58,
-   "terminal": "countertop",
-   "viable": 28
   },
   {
    "family": "restaurant",
@@ -5578,7 +5792,7 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 45,
+   "seen": 47,
    "terminal": "portable",
    "viable": 26
   },
@@ -5604,32 +5818,6 @@
   {
    "family": "other",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 42,
-   "key": "travel_agent",
-   "kind": "business",
-   "label": "Travel agent",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "travel",
-   "seen": 679,
-   "terminal": "countertop",
-   "viable": 591
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
    "fit": 62,
    "key": "driving_school",
    "kind": "business",
@@ -5649,9 +5837,87 @@
     "SK"
    ],
    "rule": "lessons",
-   "seen": 788,
+   "seen": 847,
+   "terminal": "countertop",
+   "viable": 569
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 78,
+   "key": "mobile_phone_store",
+   "kind": "business",
+   "label": "Mobile phone store",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "electronics",
+   "seen": 1747,
+   "terminal": "countertop",
+   "viable": 551
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 76,
+   "key": "food_and_beverage_store",
+   "kind": "business",
+   "label": "Food and beverage store",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "retail_generic",
+   "seen": 726,
    "terminal": "countertop",
    "viable": 524
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 76,
+   "key": "shopping_mall",
+   "kind": "business",
+   "label": "Shopping mall",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "retail_generic",
+   "seen": 839,
+   "terminal": "countertop",
+   "viable": 497
   },
   {
    "family": "trades",
@@ -5675,35 +5941,9 @@
     "YT"
    ],
    "rule": "construction",
-   "seen": 705,
+   "seen": 726,
    "terminal": "mobile",
-   "viable": 416
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 62,
-   "key": "dance_club",
-   "kind": "business",
-   "label": "Dance club",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "g_arts",
-   "seen": 657,
-   "terminal": "portable",
-   "viable": 361
+   "viable": 428
   },
   {
    "family": "wellness",
@@ -5729,9 +5969,36 @@
     "YT"
    ],
    "rule": "g_health",
-   "seen": 491,
+   "seen": 519,
    "terminal": "countertop",
-   "viable": 275
+   "viable": 292
+  },
+  {
+   "family": "transport",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 65,
+   "key": "car_rental_service",
+   "kind": "business",
+   "label": "Car rental service",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "rentals_auto",
+   "seen": 917,
+   "terminal": "countertop",
+   "viable": 286
   },
   {
    "family": "other",
@@ -5755,9 +6022,9 @@
     "YT"
    ],
    "rule": "g_services",
-   "seen": 422,
+   "seen": 446,
    "terminal": "countertop",
-   "viable": 270
+   "viable": 283
   },
   {
    "family": "wellness",
@@ -5781,9 +6048,9 @@
     "YT"
    ],
    "rule": "counselling",
-   "seen": 486,
+   "seen": 521,
    "terminal": "countertop",
-   "viable": 251
+   "viable": 268
   },
   {
    "family": "transport",
@@ -5806,9 +6073,9 @@
     "SK"
    ],
    "rule": "courier",
-   "seen": 296,
+   "seen": 316,
    "terminal": "mobile",
-   "viable": 247
+   "viable": 260
   },
   {
    "family": "retail",
@@ -5833,9 +6100,9 @@
     "YT"
    ],
    "rule": "retail_generic",
-   "seen": 1035,
+   "seen": 1098,
    "terminal": "countertop",
-   "viable": 239
+   "viable": 255
   },
   {
    "family": "restaurant",
@@ -5853,13 +6120,14 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK"
    ],
    "rule": "bars",
-   "seen": 282,
+   "seen": 291,
    "terminal": "portable",
-   "viable": 239
+   "viable": 247
   },
   {
    "family": "other",
@@ -5883,9 +6151,59 @@
     "YT"
    ],
    "rule": "print",
-   "seen": 377,
+   "seen": 391,
    "terminal": "countertop",
-   "viable": 230
+   "viable": 239
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 82,
+   "key": "gymnastics_center",
+   "kind": "business",
+   "label": "Gymnastics center",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "fitness",
+   "seen": 229,
+   "terminal": "countertop",
+   "viable": 167
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:48Z",
+   "fit": 80,
+   "key": "furniture_assembly",
+   "kind": "business",
+   "label": "Furniture assembly",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "home_goods",
+   "seen": 239,
+   "terminal": "countertop",
+   "viable": 166
   },
   {
    "family": "transport",
@@ -5908,9 +6226,9 @@
     "YT"
    ],
    "rule": "courier",
-   "seen": 327,
+   "seen": 348,
    "terminal": "mobile",
-   "viable": 148
+   "viable": 155
   },
   {
    "family": "other",
@@ -5934,9 +6252,9 @@
     "YT"
    ],
    "rule": "g_lodging",
-   "seen": 247,
+   "seen": 257,
    "terminal": "countertop",
-   "viable": 137
+   "viable": 141
   },
   {
    "family": "other",
@@ -5959,9 +6277,9 @@
     "SK"
    ],
    "rule": "entertainment",
-   "seen": 175,
+   "seen": 187,
    "terminal": "portable",
-   "viable": 126
+   "viable": 132
   },
   {
    "family": "restaurant",
@@ -5984,9 +6302,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 197,
+   "seen": 207,
    "terminal": "portable",
-   "viable": 117
+   "viable": 123
   },
   {
    "family": "retail",
@@ -6009,35 +6327,9 @@
     "SK"
    ],
    "rule": "fashion",
-   "seen": 145,
+   "seen": 153,
    "terminal": "countertop",
-   "viable": 112
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 78,
-   "key": "audio_visual_equipment_store",
-   "kind": "business",
-   "label": "Audio visual equipment store",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "electronics",
-   "seen": 125,
-   "terminal": "countertop",
-   "viable": 97
+   "viable": 117
   },
   {
    "family": "retail",
@@ -6061,35 +6353,9 @@
     "SK"
    ],
    "rule": "retail_generic",
-   "seen": 109,
+   "seen": 113,
    "terminal": "countertop",
-   "viable": 87
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:48Z",
-   "fit": 84,
-   "key": "hunting_and_fishing_store",
-   "kind": "business",
-   "label": "Hunting and fishing store",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "sporting",
-   "seen": 107,
-   "terminal": "countertop",
-   "viable": 86
+   "viable": 90
   },
   {
    "family": "transport",
@@ -6112,9 +6378,9 @@
     "YT"
    ],
    "rule": "rentals_auto",
-   "seen": 88,
+   "seen": 93,
    "terminal": "countertop",
-   "viable": 73
+   "viable": 77
   },
   {
    "family": "retail",
@@ -6137,57 +6403,9 @@
     "SK"
    ],
    "rule": "fashion",
-   "seen": 109,
+   "seen": 116,
    "terminal": "countertop",
-   "viable": 67
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 78,
-   "key": "boat_tour",
-   "kind": "business",
-   "label": "Boat tour",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "YT"
-   ],
-   "rule": "golf_ski",
-   "seen": 81,
-   "terminal": "portable",
-   "viable": 53
-  },
-  {
-   "family": "dental",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 90,
-   "key": "endodontics",
-   "kind": "business",
-   "label": "Endodontics",
-   "picked": 6,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "dental",
-   "seen": 61,
-   "terminal": "countertop",
-   "viable": 43
+   "viable": 69
   },
   {
    "family": "retail",
@@ -6209,9 +6427,29 @@
     "QC"
    ],
    "rule": "retail_generic",
-   "seen": 59,
+   "seen": 60,
    "terminal": "countertop",
-   "viable": 39
+   "viable": 40
+  },
+  {
+   "family": "vet",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 88,
+   "key": "horse_boarding",
+   "kind": "business",
+   "label": "Horse boarding",
+   "picked": 6,
+   "provinces": [
+    "AB",
+    "BC",
+    "NL",
+    "ON",
+    "QC"
+   ],
+   "rule": "pet_services",
+   "seen": 25,
+   "terminal": "portable",
+   "viable": 18
   },
   {
    "family": "transport",
@@ -6229,7 +6467,7 @@
     "ON"
    ],
    "rule": "taxi",
-   "seen": 42,
+   "seen": 44,
    "terminal": "mobile",
    "viable": 9
   },
@@ -6257,9 +6495,9 @@
     "YT"
    ],
    "rule": "g_health",
-   "seen": 2151,
+   "seen": 2238,
    "terminal": "countertop",
-   "viable": 885
+   "viable": 938
   },
   {
    "family": "restaurant",
@@ -6283,9 +6521,36 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 1135,
+   "seen": 1216,
    "terminal": "portable",
-   "viable": 862
+   "viable": 922
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 86,
+   "key": "shoe_store",
+   "kind": "business",
+   "label": "Shoe store",
+   "picked": 5,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "fashion",
+   "seen": 1570,
+   "terminal": "countertop",
+   "viable": 912
   },
   {
    "family": "trades",
@@ -6310,9 +6575,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 1216,
+   "seen": 1283,
    "terminal": "mobile",
-   "viable": 819
+   "viable": 869
   },
   {
    "family": "trades",
@@ -6337,9 +6602,34 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 1161,
+   "seen": 1233,
    "terminal": "mobile",
-   "viable": 769
+   "viable": 822
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 62,
+   "key": "music_school",
+   "kind": "business",
+   "label": "Music school",
+   "picked": 5,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "lessons",
+   "seen": 975,
+   "terminal": "countertop",
+   "viable": 727
   },
   {
    "family": "other",
@@ -6364,42 +6654,17 @@
     "YT"
    ],
    "rule": "entertainment",
-   "seen": 1364,
+   "seen": 1439,
    "terminal": "portable",
-   "viable": 681
+   "viable": 719
   },
   {
    "family": "other",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 62,
-   "key": "music_school",
+   "fit": 38,
+   "key": "child_care_and_day_care",
    "kind": "business",
-   "label": "Music school",
-   "picked": 5,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "lessons",
-   "seen": 912,
-   "terminal": "countertop",
-   "viable": 675
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 78,
-   "key": "mobile_phone_store",
-   "kind": "business",
-   "label": "Mobile phone store",
+   "label": "Child care and day care",
    "picked": 5,
    "provinces": [
     "AB",
@@ -6414,18 +6679,18 @@
     "SK",
     "YT"
    ],
-   "rule": "electronics",
-   "seen": 1656,
+   "rule": "child_care",
+   "seen": 588,
    "terminal": "countertop",
-   "viable": 524
+   "viable": 495
   },
   {
-   "family": "retail",
+   "family": "restaurant",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 76,
-   "key": "shopping_mall",
+   "fit": 93,
+   "key": "dessert_shop",
    "kind": "business",
-   "label": "Shopping mall",
+   "label": "Dessert shop",
    "picked": 5,
    "provinces": [
     "AB",
@@ -6434,16 +6699,17 @@
     "NB",
     "NL",
     "NS",
+    "NU",
     "ON",
     "PE",
     "QC",
     "SK",
     "YT"
    ],
-   "rule": "retail_generic",
-   "seen": 790,
+   "rule": "cafe",
+   "seen": 650,
    "terminal": "countertop",
-   "viable": 474
+   "viable": 410
   },
   {
    "family": "trades",
@@ -6466,36 +6732,9 @@
     "SK"
    ],
    "rule": "construction",
-   "seen": 315,
+   "seen": 335,
    "terminal": "mobile",
-   "viable": 275
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 65,
-   "key": "car_rental_service",
-   "kind": "business",
-   "label": "Car rental service",
-   "picked": 5,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "rentals_auto",
-   "seen": 856,
-   "terminal": "countertop",
-   "viable": 273
+   "viable": 293
   },
   {
    "family": "wellness",
@@ -6513,6 +6752,7 @@
     "NL",
     "NS",
     "NT",
+    "NU",
     "ON",
     "PE",
     "QC",
@@ -6520,34 +6760,9 @@
     "YT"
    ],
    "rule": "sports_club",
-   "seen": 401,
+   "seen": 425,
    "terminal": "countertop",
-   "viable": 245
-  },
-  {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 90,
-   "key": "garage_door_service",
-   "kind": "business",
-   "label": "Garage door service",
-   "picked": 5,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "auto_service",
-   "seen": 288,
-   "terminal": "countertop",
-   "viable": 194
+   "viable": 260
   },
   {
    "family": "other",
@@ -6573,35 +6788,9 @@
     "YT"
    ],
    "rule": "golf_ski",
-   "seen": 368,
+   "seen": 389,
    "terminal": "portable",
-   "viable": 182
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 76,
-   "key": "auction_house",
-   "kind": "business",
-   "label": "Auction house",
-   "picked": 5,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "retail_generic",
-   "seen": 225,
-   "terminal": "countertop",
-   "viable": 166
+   "viable": 190
   },
   {
    "family": "restaurant",
@@ -6625,17 +6814,17 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 216,
+   "seen": 243,
    "terminal": "portable",
-   "viable": 164
+   "viable": 183
   },
   {
-   "family": "wellness",
+   "family": "retail",
    "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 82,
-   "key": "gymnastics_center",
+   "fit": 76,
+   "key": "auction_house",
    "kind": "business",
-   "label": "Gymnastics center",
+   "label": "Auction house",
    "picked": 5,
    "provinces": [
     "AB",
@@ -6644,15 +6833,16 @@
     "NB",
     "NL",
     "NS",
+    "NT",
     "ON",
     "PE",
     "QC",
     "SK"
    ],
-   "rule": "fitness",
-   "seen": 219,
+   "rule": "retail_generic",
+   "seen": 243,
    "terminal": "countertop",
-   "viable": 160
+   "viable": 181
   },
   {
    "family": "landscaper",
@@ -6676,17 +6866,17 @@
     "YT"
    ],
    "rule": "landscaping",
-   "seen": 301,
+   "seen": 313,
    "terminal": "mobile",
-   "viable": 159
+   "viable": 169
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:48Z",
-   "fit": 80,
-   "key": "furniture_assembly",
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 84,
+   "key": "shoe_repair",
    "kind": "business",
-   "label": "Furniture assembly",
+   "label": "Shoe repair",
    "picked": 5,
    "provinces": [
     "AB",
@@ -6700,10 +6890,10 @@
     "QC",
     "SK"
    ],
-   "rule": "home_goods",
-   "seen": 224,
+   "rule": "cleaners",
+   "seen": 158,
    "terminal": "countertop",
-   "viable": 153
+   "viable": 117
   },
   {
    "family": "automotive",
@@ -6726,9 +6916,33 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 130,
+   "seen": 141,
    "terminal": "countertop",
-   "viable": 103
+   "viable": 105
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:47Z",
+   "fit": 45,
+   "key": "structural_engineer",
+   "kind": "business",
+   "label": "Structural engineer",
+   "picked": 5,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "construction",
+   "seen": 132,
+   "terminal": "mobile",
+   "viable": 105
   },
   {
    "family": "restaurant",
@@ -6751,9 +6965,9 @@
     "YT"
    ],
    "rule": "bars",
-   "seen": 112,
+   "seen": 114,
    "terminal": "portable",
-   "viable": 83
+   "viable": 85
   },
   {
    "family": "other",
@@ -6777,9 +6991,9 @@
     "YT"
    ],
    "rule": "lodging",
-   "seen": 63,
+   "seen": 64,
    "terminal": "countertop",
-   "viable": 56
+   "viable": 57
   },
   {
    "family": "trades",
@@ -6797,14 +7011,15 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK",
     "YT"
    ],
    "rule": "cleaning",
-   "seen": 94,
+   "seen": 98,
    "terminal": "mobile",
-   "viable": 41
+   "viable": 45
   },
   {
    "family": "vet",
@@ -6820,13 +7035,57 @@
     "NB",
     "NL",
     "ON",
+    "PE",
     "QC",
     "SK"
    ],
    "rule": "pet_services",
-   "seen": 89,
+   "seen": 96,
    "terminal": "portable",
+   "viable": 36
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 84,
+   "key": "academic_bookstore",
+   "kind": "business",
+   "label": "Academic bookstore",
+   "picked": 5,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "hobby",
+   "seen": 46,
+   "terminal": "countertop",
    "viable": 34
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 85,
+   "key": "herb_and_spice_store",
+   "kind": "business",
+   "label": "Herb and spice store",
+   "picked": 5,
+   "provinces": [
+    "AB",
+    "BC",
+    "ON",
+    "SK"
+   ],
+   "rule": "food_retail",
+   "seen": 74,
+   "terminal": "countertop",
+   "viable": 31
   },
   {
    "family": "wellness",
@@ -6843,7 +7102,7 @@
     "ON"
    ],
    "rule": "rehab",
-   "seen": 55,
+   "seen": 59,
    "terminal": "countertop",
    "viable": 25
   },
@@ -6865,29 +7124,9 @@
     "ON"
    ],
    "rule": "markets",
-   "seen": 33,
+   "seen": 35,
    "terminal": "mobile",
    "viable": 20
-  },
-  {
-   "family": "vet",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 88,
-   "key": "horse_boarding",
-   "kind": "business",
-   "label": "Horse boarding",
-   "picked": 5,
-   "provinces": [
-    "AB",
-    "BC",
-    "NL",
-    "ON",
-    "QC"
-   ],
-   "rule": "pet_services",
-   "seen": 23,
-   "terminal": "portable",
-   "viable": 17
   },
   {
    "family": "salon",
@@ -6905,37 +7144,9 @@
     "ON"
    ],
    "rule": "tattoo",
-   "seen": 27,
+   "seen": 29,
    "terminal": "portable",
    "viable": 17
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "restaurant",
-   "kind": "business",
-   "label": "Restaurant",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "restaurant",
-   "seen": 4308,
-   "terminal": "portable",
-   "viable": 2608
   },
   {
    "family": "trades",
@@ -6959,36 +7170,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 1323,
+   "seen": 1404,
    "terminal": "mobile",
-   "viable": 971
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 86,
-   "key": "shoe_store",
-   "kind": "business",
-   "label": "Shoe store",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "fashion",
-   "seen": 1469,
-   "terminal": "countertop",
-   "viable": 854
+   "viable": 1034
   },
   {
    "family": "retail",
@@ -7012,9 +7196,9 @@
     "YT"
    ],
    "rule": "hobby",
-   "seen": 830,
+   "seen": 884,
    "terminal": "countertop",
-   "viable": 628
+   "viable": 669
   },
   {
    "family": "salon",
@@ -7039,9 +7223,9 @@
     "YT"
    ],
    "rule": "salon",
-   "seen": 631,
+   "seen": 666,
    "terminal": "portable",
-   "viable": 595
+   "viable": 626
   },
   {
    "family": "trades",
@@ -7067,35 +7251,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 1152,
+   "seen": 1229,
    "terminal": "mobile",
-   "viable": 534
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 38,
-   "key": "child_care_and_day_care",
-   "kind": "business",
-   "label": "Child care and day care",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "child_care",
-   "seen": 556,
-   "terminal": "countertop",
-   "viable": 468
+   "viable": 569
   },
   {
    "family": "other",
@@ -7120,35 +7278,9 @@
     "YT"
    ],
    "rule": "g_services",
-   "seen": 556,
+   "seen": 590,
    "terminal": "countertop",
-   "viable": 405
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 93,
-   "key": "dessert_shop",
-   "kind": "business",
-   "label": "Dessert shop",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "cafe",
-   "seen": 604,
-   "terminal": "countertop",
-   "viable": 386
+   "viable": 432
   },
   {
    "family": "other",
@@ -7166,14 +7298,39 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK",
     "YT"
    ],
    "rule": "lessons",
-   "seen": 773,
+   "seen": 816,
    "terminal": "countertop",
-   "viable": 356
+   "viable": 376
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T18:44:44Z",
+   "fit": 94,
+   "key": "greek_restaurant",
+   "kind": "business",
+   "label": "Greek restaurant",
+   "picked": 4,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "restaurant",
+   "seen": 449,
+   "terminal": "portable",
+   "viable": 300
   },
   {
    "family": "other",
@@ -7198,33 +7355,9 @@
     "YT"
    ],
    "rule": "lodging",
-   "seen": 382,
+   "seen": 402,
    "terminal": "countertop",
-   "viable": 282
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:44Z",
-   "fit": 94,
-   "key": "greek_restaurant",
-   "kind": "business",
-   "label": "Greek restaurant",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "restaurant",
-   "seen": 416,
-   "terminal": "portable",
-   "viable": 279
+   "viable": 297
   },
   {
    "family": "salon",
@@ -7245,9 +7378,9 @@
     "SK"
    ],
    "rule": "salon",
-   "seen": 260,
+   "seen": 269,
    "terminal": "portable",
-   "viable": 210
+   "viable": 218
   },
   {
    "family": "other",
@@ -7270,9 +7403,9 @@
     "SK"
    ],
    "rule": "g_arts",
-   "seen": 269,
+   "seen": 280,
    "terminal": "portable",
-   "viable": 194
+   "viable": 203
   },
   {
    "family": "trades",
@@ -7290,13 +7423,14 @@
     "NL",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK"
    ],
    "rule": "cleaning",
-   "seen": 203,
+   "seen": 214,
    "terminal": "mobile",
-   "viable": 130
+   "viable": 139
   },
   {
    "family": "retail",
@@ -7319,17 +7453,17 @@
     "SK"
    ],
    "rule": "hobby",
-   "seen": 147,
+   "seen": 155,
    "terminal": "countertop",
-   "viable": 112
+   "viable": 118
   },
   {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 84,
-   "key": "shoe_repair",
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:47Z",
+   "fit": 86,
+   "key": "vision_or_eye_care_clinic",
    "kind": "business",
-   "label": "Shoe repair",
+   "label": "Vision or eye care clinic",
    "picked": 4,
    "provinces": [
     "AB",
@@ -7339,38 +7473,13 @@
     "NL",
     "NS",
     "ON",
-    "PE",
     "QC",
     "SK"
    ],
-   "rule": "cleaners",
-   "seen": 150,
+   "rule": "eye_ear",
+   "seen": 143,
    "terminal": "countertop",
-   "viable": 111
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:47Z",
-   "fit": 45,
-   "key": "structural_engineer",
-   "kind": "business",
-   "label": "Structural engineer",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "construction",
-   "seen": 124,
-   "terminal": "mobile",
-   "viable": 101
+   "viable": 115
   },
   {
    "family": "automotive",
@@ -7387,13 +7496,14 @@
     "NB",
     "NS",
     "ON",
+    "PE",
     "QC",
     "SK"
    ],
    "rule": "g_auto",
-   "seen": 119,
+   "seen": 125,
    "terminal": "countertop",
-   "viable": 96
+   "viable": 101
   },
   {
    "family": "other",
@@ -7417,9 +7527,60 @@
     "YT"
    ],
    "rule": "print",
-   "seen": 238,
+   "seen": 249,
    "terminal": "countertop",
-   "viable": 95
+   "viable": 97
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 60,
+   "key": "hockey_arena",
+   "kind": "business",
+   "label": "Hockey arena",
+   "picked": 4,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "sports_club",
+   "seen": 139,
+   "terminal": "countertop",
+   "viable": 92
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 80,
+   "key": "b2b_surgical_appliances_and_supplies",
+   "kind": "business",
+   "label": "B2b surgical appliances and supplies",
+   "picked": 4,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "home_goods",
+   "seen": 157,
+   "terminal": "countertop",
+   "viable": 87
   },
   {
    "family": "retail",
@@ -7444,9 +7605,9 @@
     "YT"
    ],
    "rule": "retail_generic",
-   "seen": 78,
+   "seen": 83,
    "terminal": "countertop",
-   "viable": 66
+   "viable": 70
   },
   {
    "family": "spa",
@@ -7469,7 +7630,7 @@
     "SK"
    ],
    "rule": "spa",
-   "seen": 84,
+   "seen": 87,
    "terminal": "portable",
    "viable": 44
   },
@@ -7496,7 +7657,7 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 101,
+   "seen": 103,
    "terminal": "portable",
    "viable": 43
   },
@@ -7518,52 +7679,9 @@
     "QC"
    ],
    "rule": "rentals_auto",
-   "seen": 70,
+   "seen": 75,
    "terminal": "countertop",
-   "viable": 40
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 84,
-   "key": "academic_bookstore",
-   "kind": "business",
-   "label": "Academic bookstore",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "hobby",
-   "seen": 43,
-   "terminal": "countertop",
-   "viable": 33
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 85,
-   "key": "herb_and_spice_store",
-   "kind": "business",
-   "label": "Herb and spice store",
-   "picked": 4,
-   "provinces": [
-    "AB",
-    "BC",
-    "ON",
-    "SK"
-   ],
-   "rule": "food_retail",
-   "seen": 65,
-   "terminal": "countertop",
-   "viable": 30
+   "viable": 41
   },
   {
    "family": "other",
@@ -7603,9 +7721,30 @@
     "PE"
    ],
    "rule": "g_auto",
-   "seen": 50,
+   "seen": 54,
    "terminal": "countertop",
-   "viable": 24
+   "viable": 25
+  },
+  {
+   "family": "automotive",
+   "first_seen": "2026-10-19T18:44:49Z",
+   "fit": 90,
+   "key": "auto_upholstery",
+   "kind": "business",
+   "label": "Auto upholstery",
+   "picked": 4,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "ON"
+   ],
+   "rule": "auto_service",
+   "seen": 26,
+   "terminal": "countertop",
+   "viable": 20
   },
   {
    "family": "wellness",
@@ -7624,7 +7763,7 @@
     "SK"
    ],
    "rule": "eye_ear",
-   "seen": 20,
+   "seen": 21,
    "terminal": "countertop",
    "viable": 19
   },
@@ -7666,9 +7805,9 @@
     "ON"
    ],
    "rule": "rehab",
-   "seen": 9,
+   "seen": 10,
    "terminal": "countertop",
-   "viable": 9
+   "viable": 10
   },
   {
    "family": "transport",
@@ -7691,6 +7830,28 @@
    "seen": 16,
    "terminal": "mobile",
    "viable": 9
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T19:06:00Z",
+   "fit": 92,
+   "key": "airport_lounge",
+   "kind": "business",
+   "label": "Airport lounge",
+   "picked": 4,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NL",
+    "ON",
+    "PE",
+    "SK"
+   ],
+   "rule": "bars",
+   "seen": 20,
+   "terminal": "portable",
+   "viable": 6
   },
   {
    "family": "salon",
@@ -7733,9 +7894,9 @@
     "YT"
    ],
    "rule": "g_professional",
-   "seen": 2596,
+   "seen": 2748,
    "terminal": "countertop",
-   "viable": 2167
+   "viable": 2297
   },
   {
    "family": "restaurant",
@@ -7759,9 +7920,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 1218,
+   "seen": 1289,
    "terminal": "portable",
-   "viable": 767
+   "viable": 800
   },
   {
    "family": "other",
@@ -7786,17 +7947,17 @@
     "YT"
    ],
    "rule": "b2b",
-   "seen": 715,
+   "seen": 748,
    "terminal": "countertop",
-   "viable": 506
+   "viable": 536
   },
   {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 76,
-   "key": "food_and_beverage_store",
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 48,
+   "key": "museum",
    "kind": "business",
-   "label": "Food and beverage store",
+   "label": "Museum",
    "picked": 3,
    "provinces": [
     "AB",
@@ -7811,10 +7972,10 @@
     "SK",
     "YT"
    ],
-   "rule": "retail_generic",
-   "seen": 688,
-   "terminal": "countertop",
-   "viable": 498
+   "rule": "culture",
+   "seen": 527,
+   "terminal": "portable",
+   "viable": 413
   },
   {
    "family": "retail",
@@ -7838,9 +7999,9 @@
     "SK"
    ],
    "rule": "hobby",
-   "seen": 352,
+   "seen": 377,
    "terminal": "countertop",
-   "viable": 288
+   "viable": 310
   },
   {
    "family": "retail",
@@ -7863,35 +8024,9 @@
     "SK"
    ],
    "rule": "retail_generic",
-   "seen": 398,
+   "seen": 432,
    "terminal": "countertop",
-   "viable": 286
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 55,
-   "key": "music_production",
-   "kind": "business",
-   "label": "Music production",
-   "picked": 3,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "g_services",
-   "seen": 493,
-   "terminal": "countertop",
-   "viable": 258
+   "viable": 308
   },
   {
    "family": "retail",
@@ -7915,9 +8050,35 @@
     "YT"
    ],
    "rule": "hobby",
-   "seen": 374,
+   "seen": 394,
    "terminal": "countertop",
-   "viable": 254
+   "viable": 270
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 55,
+   "key": "music_production",
+   "kind": "business",
+   "label": "Music production",
+   "picked": 3,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "g_services",
+   "seen": 518,
+   "terminal": "countertop",
+   "viable": 267
   },
   {
    "family": "trades",
@@ -7942,9 +8103,9 @@
     "YT"
    ],
    "rule": "cleaning",
-   "seen": 390,
+   "seen": 412,
    "terminal": "mobile",
-   "viable": 243
+   "viable": 258
   },
   {
    "family": "retail",
@@ -7967,9 +8128,9 @@
     "YT"
    ],
    "rule": "fashion",
-   "seen": 316,
+   "seen": 336,
    "terminal": "countertop",
-   "viable": 239
+   "viable": 257
   },
   {
    "family": "wellness",
@@ -7992,9 +8153,9 @@
     "SK"
    ],
    "rule": "sports_club",
-   "seen": 314,
+   "seen": 333,
    "terminal": "countertop",
-   "viable": 233
+   "viable": 245
   },
   {
    "family": "retail",
@@ -8020,9 +8181,9 @@
     "YT"
    ],
    "rule": "retail_generic",
-   "seen": 752,
+   "seen": 808,
    "terminal": "countertop",
-   "viable": 194
+   "viable": 207
   },
   {
    "family": "restaurant",
@@ -8046,9 +8207,9 @@
     "YT"
    ],
    "rule": "bars",
-   "seen": 615,
+   "seen": 657,
    "terminal": "portable",
-   "viable": 179
+   "viable": 189
   },
   {
    "family": "salon",
@@ -8071,9 +8232,9 @@
     "SK"
    ],
    "rule": "salon",
-   "seen": 203,
+   "seen": 216,
    "terminal": "portable",
-   "viable": 177
+   "viable": 187
   },
   {
    "family": "wellness",
@@ -8097,9 +8258,33 @@
     "SK"
    ],
    "rule": "sports_club",
-   "seen": 281,
+   "seen": 301,
    "terminal": "countertop",
-   "viable": 167
+   "viable": 176
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 72,
+   "key": "camera_and_photography_store",
+   "kind": "business",
+   "label": "Camera and photography store",
+   "picked": 3,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "photo_events",
+   "seen": 273,
+   "terminal": "mobile",
+   "viable": 174
   },
   {
    "family": "automotive",
@@ -8124,9 +8309,9 @@
     "YT"
    ],
    "rule": "auto_service",
-   "seen": 391,
+   "seen": 417,
    "terminal": "countertop",
-   "viable": 162
+   "viable": 170
   },
   {
    "family": "wellness",
@@ -8150,9 +8335,9 @@
     "YT"
    ],
    "rule": "rehab",
-   "seen": 237,
+   "seen": 251,
    "terminal": "countertop",
-   "viable": 144
+   "viable": 155
   },
   {
    "family": "salon",
@@ -8174,9 +8359,9 @@
     "SK"
    ],
    "rule": "salon",
-   "seen": 401,
+   "seen": 427,
    "terminal": "portable",
-   "viable": 140
+   "viable": 150
   },
   {
    "family": "trades",
@@ -8199,34 +8384,9 @@
     "SK"
    ],
    "rule": "construction",
-   "seen": 234,
+   "seen": 241,
    "terminal": "mobile",
-   "viable": 131
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 74,
-   "key": "auto_restoration_service",
-   "kind": "business",
-   "label": "Auto restoration service",
-   "picked": 3,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "cleaning",
-   "seen": 192,
-   "terminal": "mobile",
-   "viable": 122
+   "viable": 136
   },
   {
    "family": "retail",
@@ -8250,9 +8410,58 @@
     "YT"
    ],
    "rule": "home_goods",
-   "seen": 185,
+   "seen": 197,
    "terminal": "countertop",
-   "viable": 121
+   "viable": 128
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 74,
+   "key": "auto_restoration_service",
+   "kind": "business",
+   "label": "Auto restoration service",
+   "picked": 3,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "cleaning",
+   "seen": 203,
+   "terminal": "mobile",
+   "viable": 127
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 76,
+   "key": "car_window_tinting",
+   "kind": "business",
+   "label": "Car window tinting",
+   "picked": 3,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "trades",
+   "seen": 164,
+   "terminal": "mobile",
+   "viable": 125
   },
   {
    "family": "restaurant",
@@ -8276,33 +8485,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 362,
+   "seen": 376,
    "terminal": "portable",
-   "viable": 120
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 76,
-   "key": "car_window_tinting",
-   "kind": "business",
-   "label": "Car window tinting",
-   "picked": 3,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "trades",
-   "seen": 154,
-   "terminal": "mobile",
-   "viable": 118
+   "viable": 124
   },
   {
    "family": "wellness",
@@ -8325,9 +8510,9 @@
     "SK"
    ],
    "rule": "g_sport",
-   "seen": 196,
+   "seen": 208,
    "terminal": "countertop",
-   "viable": 116
+   "viable": 123
   },
   {
    "family": "transport",
@@ -8350,33 +8535,9 @@
     "SK"
    ],
    "rule": "rentals_auto",
-   "seen": 145,
+   "seen": 155,
    "terminal": "countertop",
-   "viable": 111
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T18:44:47Z",
-   "fit": 86,
-   "key": "vision_or_eye_care_clinic",
-   "kind": "business",
-   "label": "Vision or eye care clinic",
-   "picked": 3,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "eye_ear",
-   "seen": 133,
-   "terminal": "countertop",
-   "viable": 108
+   "viable": 117
   },
   {
    "family": "retail",
@@ -8401,9 +8562,9 @@
     "YT"
    ],
    "rule": "fashion",
-   "seen": 281,
+   "seen": 293,
    "terminal": "countertop",
-   "viable": 106
+   "viable": 111
   },
   {
    "family": "landscaper",
@@ -8424,33 +8585,9 @@
     "SK"
    ],
    "rule": "landscaping",
-   "seen": 113,
+   "seen": 121,
    "terminal": "mobile",
-   "viable": 100
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 80,
-   "key": "b2b_surgical_appliances_and_supplies",
-   "kind": "business",
-   "label": "B2b surgical appliances and supplies",
-   "picked": 3,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "home_goods",
-   "seen": 149,
-   "terminal": "countertop",
-   "viable": 85
+   "viable": 108
   },
   {
    "family": "retail",
@@ -8472,9 +8609,9 @@
     "SK"
    ],
    "rule": "home_goods",
-   "seen": 120,
+   "seen": 124,
    "terminal": "countertop",
-   "viable": 76
+   "viable": 79
   },
   {
    "family": "professional",
@@ -8496,9 +8633,31 @@
     "SK"
    ],
    "rule": "tax_notary",
-   "seen": 79,
+   "seen": 83,
    "terminal": "countertop",
-   "viable": 67
+   "viable": 70
+  },
+  {
+   "family": "automotive",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 78,
+   "key": "auto_loan_provider",
+   "kind": "business",
+   "label": "Auto loan provider",
+   "picked": 3,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "SK"
+   ],
+   "rule": "g_auto",
+   "seen": 69,
+   "terminal": "countertop",
+   "viable": 68
   },
   {
    "family": "other",
@@ -8523,9 +8682,9 @@
     "YT"
    ],
    "rule": "lodging",
-   "seen": 74,
+   "seen": 75,
    "terminal": "countertop",
-   "viable": 66
+   "viable": 67
   },
   {
    "family": "wellness",
@@ -8548,9 +8707,9 @@
     "SK"
    ],
    "rule": "sports_club",
-   "seen": 104,
+   "seen": 114,
    "terminal": "countertop",
-   "viable": 60
+   "viable": 65
   },
   {
    "family": "wellness",
@@ -8573,9 +8732,9 @@
     "YT"
    ],
    "rule": "fitness",
-   "seen": 92,
+   "seen": 96,
    "terminal": "countertop",
-   "viable": 55
+   "viable": 58
   },
   {
    "family": "wellness",
@@ -8599,9 +8758,9 @@
     "YT"
    ],
    "rule": "g_sport",
-   "seen": 151,
+   "seen": 159,
    "terminal": "countertop",
-   "viable": 54
+   "viable": 57
   },
   {
    "family": "other",
@@ -8627,9 +8786,9 @@
     "YT"
    ],
    "rule": "g_lodging",
-   "seen": 107,
+   "seen": 110,
    "terminal": "countertop",
-   "viable": 52
+   "viable": 54
   },
   {
    "family": "other",
@@ -8650,9 +8809,9 @@
     "SK"
    ],
    "rule": "golf_ski",
-   "seen": 44,
+   "seen": 46,
    "terminal": "portable",
-   "viable": 37
+   "viable": 39
   },
   {
    "family": "wellness",
@@ -8674,30 +8833,52 @@
     "SK"
    ],
    "rule": "eye_ear",
-   "seen": 57,
+   "seen": 60,
    "terminal": "countertop",
    "viable": 21
   },
   {
-   "family": "automotive",
-   "first_seen": "2026-10-19T18:44:49Z",
-   "fit": 90,
-   "key": "auto_upholstery",
+   "family": "wellness",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 88,
+   "key": "homeopathy",
    "kind": "business",
-   "label": "Auto upholstery",
+   "label": "Homeopathy",
+   "picked": 3,
+   "provinces": [
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON"
+   ],
+   "rule": "rehab",
+   "seen": 14,
+   "terminal": "countertop",
+   "viable": 14
+  },
+  {
+   "family": "restaurant",
+   "first_seen": "2026-10-19T19:05:43Z",
+   "fit": 86,
+   "key": "no_category_g_food",
+   "kind": "business",
+   "label": "No category, the name suggests: Food and drink (general)",
    "picked": 3,
    "provinces": [
     "AB",
     "BC",
     "MB",
     "NB",
-    "NL",
-    "ON"
+    "NS",
+    "NT",
+    "ON",
+    "YT"
    ],
-   "rule": "auto_service",
-   "seen": 24,
-   "terminal": "countertop",
-   "viable": 19
+   "rule": "g_food",
+   "seen": 38,
+   "terminal": "portable",
+   "viable": 14
   },
   {
    "family": "retail",
@@ -8750,7 +8931,7 @@
     "ON"
    ],
    "rule": "g_food",
-   "seen": 19,
+   "seen": 21,
    "terminal": "portable",
    "viable": 8
   },
@@ -8796,23 +8977,21 @@
    "viable": 8
   },
   {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T19:06:00Z",
-   "fit": 92,
-   "key": "airport_lounge",
+   "family": "vet",
+   "first_seen": "2026-10-19T19:12:20Z",
+   "fit": 88,
+   "key": "no_category_pet_services",
    "kind": "business",
-   "label": "Airport lounge",
+   "label": "No category, the name suggests: Pet services",
    "picked": 3,
    "provinces": [
-    "AB",
     "BC",
     "MB",
-    "NL",
     "ON",
-    "SK"
+    "QC"
    ],
-   "rule": "bars",
-   "seen": 19,
+   "rule": "pet_services",
+   "seen": 7,
    "terminal": "portable",
    "viable": 5
   },
@@ -8829,7 +9008,7 @@
     "ON"
    ],
    "rule": "vet",
-   "seen": 9,
+   "seen": 10,
    "terminal": "countertop",
    "viable": 3
   },
@@ -8855,9 +9034,9 @@
     "YT"
    ],
    "rule": "b2b",
-   "seen": 1713,
+   "seen": 1793,
    "terminal": "countertop",
-   "viable": 1297
+   "viable": 1359
   },
   {
    "family": "professional",
@@ -8882,9 +9061,9 @@
     "YT"
    ],
    "rule": "g_professional",
-   "seen": 1036,
+   "seen": 1077,
    "terminal": "countertop",
-   "viable": 885
+   "viable": 924
   },
   {
    "family": "other",
@@ -8909,9 +9088,9 @@
     "YT"
    ],
    "rule": "b2b",
-   "seen": 1177,
+   "seen": 1232,
    "terminal": "countertop",
-   "viable": 710
+   "viable": 742
   },
   {
    "family": "automotive",
@@ -8934,9 +9113,9 @@
     "SK"
    ],
    "rule": "auto_sales",
-   "seen": 854,
+   "seen": 931,
    "terminal": "countertop",
-   "viable": 559
+   "viable": 616
   },
   {
    "family": "restaurant",
@@ -8960,9 +9139,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 1136,
+   "seen": 1207,
    "terminal": "portable",
-   "viable": 529
+   "viable": 567
   },
   {
    "family": "restaurant",
@@ -8985,9 +9164,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 587,
+   "seen": 644,
    "terminal": "portable",
-   "viable": 433
+   "viable": 477
   },
   {
    "family": "restaurant",
@@ -9011,35 +9190,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 629,
+   "seen": 673,
    "terminal": "portable",
-   "viable": 416
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 48,
-   "key": "museum",
-   "kind": "business",
-   "label": "Museum",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "culture",
-   "seen": 491,
-   "terminal": "portable",
-   "viable": 383
+   "viable": 444
   },
   {
    "family": "restaurant",
@@ -9062,9 +9215,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 538,
+   "seen": 561,
    "terminal": "portable",
-   "viable": 361
+   "viable": 380
   },
   {
    "family": "trades",
@@ -9088,9 +9241,9 @@
     "YT"
    ],
    "rule": "cleaning",
-   "seen": 404,
+   "seen": 437,
    "terminal": "mobile",
-   "viable": 288
+   "viable": 313
   },
   {
    "family": "restaurant",
@@ -9115,9 +9268,9 @@
     "YT"
    ],
    "rule": "restaurant",
-   "seen": 1626,
+   "seen": 1725,
    "terminal": "portable",
-   "viable": 271
+   "viable": 295
   },
   {
    "family": "trades",
@@ -9141,9 +9294,36 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 388,
+   "seen": 414,
    "terminal": "mobile",
-   "viable": 262
+   "viable": 284
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 70,
+   "key": "movie_theater",
+   "kind": "business",
+   "label": "Movie theater",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+   ],
+   "rule": "entertainment",
+   "seen": 421,
+   "terminal": "portable",
+   "viable": 266
   },
   {
    "family": "salon",
@@ -9166,9 +9346,9 @@
     "SK"
    ],
    "rule": "salon",
-   "seen": 405,
+   "seen": 426,
    "terminal": "portable",
-   "viable": 254
+   "viable": 263
   },
   {
    "family": "wellness",
@@ -9193,9 +9373,9 @@
     "YT"
    ],
    "rule": "medical_clinic",
-   "seen": 425,
+   "seen": 445,
    "terminal": "countertop",
-   "viable": 250
+   "viable": 259
   },
   {
    "family": "restaurant",
@@ -9216,9 +9396,9 @@
     "SK"
    ],
    "rule": "bars",
-   "seen": 270,
+   "seen": 291,
    "terminal": "portable",
-   "viable": 238
+   "viable": 258
   },
   {
    "family": "restaurant",
@@ -9240,9 +9420,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 259,
+   "seen": 279,
    "terminal": "portable",
-   "viable": 230
+   "viable": 248
   },
   {
    "family": "wellness",
@@ -9266,9 +9446,34 @@
     "YT"
    ],
    "rule": "fitness",
-   "seen": 329,
+   "seen": 349,
    "terminal": "countertop",
-   "viable": 230
+   "viable": 245
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 72,
+   "key": "cosmetics_and_fragrance_store",
+   "kind": "business",
+   "label": "Cosmetics and fragrance store",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "cosmetic_med",
+   "seen": 308,
+   "terminal": "countertop",
+   "viable": 228
   },
   {
    "family": "restaurant",
@@ -9291,9 +9496,9 @@
     "SK"
    ],
    "rule": "restaurant",
-   "seen": 325,
+   "seen": 350,
    "terminal": "portable",
-   "viable": 212
+   "viable": 225
   },
   {
    "family": "transport",
@@ -9317,9 +9522,35 @@
     "SK"
    ],
    "rule": "courier",
-   "seen": 447,
+   "seen": 474,
    "terminal": "mobile",
-   "viable": 206
+   "viable": 221
+  },
+  {
+   "family": "wellness",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 58,
+   "key": "no_category_g_health",
+   "kind": "business",
+   "label": "No category, the name suggests: Health (general)",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "g_health",
+   "seen": 285,
+   "terminal": "countertop",
+   "viable": 192
   },
   {
    "family": "other",
@@ -9336,6 +9567,7 @@
     "NB",
     "NL",
     "NS",
+    "NU",
     "ON",
     "PE",
     "QC",
@@ -9343,33 +9575,9 @@
     "YT"
    ],
    "rule": "g_services",
-   "seen": 379,
+   "seen": 405,
    "terminal": "countertop",
-   "viable": 179
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 72,
-   "key": "camera_and_photography_store",
-   "kind": "business",
-   "label": "Camera and photography store",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "photo_events",
-   "seen": 259,
-   "terminal": "mobile",
-   "viable": 167
+   "viable": 189
   },
   {
    "family": "trades",
@@ -9393,7 +9601,55 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 262,
+   "seen": 276,
+   "terminal": "mobile",
+   "viable": 177
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T19:05:42Z",
+   "fit": 74,
+   "key": "no_category_cleaning",
+   "kind": "business",
+   "label": "No category, the name suggests: Cleaning, pest and junk removal",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "cleaning",
+   "seen": 206,
+   "terminal": "mobile",
+   "viable": 173
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T19:05:40Z",
+   "fit": 72,
+   "key": "no_category_photo_events",
+   "kind": "business",
+   "label": "No category, the name suggests: Photography and events",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "photo_events",
+   "seen": 201,
    "terminal": "mobile",
    "viable": 167
   },
@@ -9418,9 +9674,9 @@
     "SK"
    ],
    "rule": "cleaning",
-   "seen": 267,
+   "seen": 283,
    "terminal": "mobile",
-   "viable": 158
+   "viable": 167
   },
   {
    "family": "trades",
@@ -9445,34 +9701,9 @@
     "YT"
    ],
    "rule": "trades",
-   "seen": 217,
+   "seen": 223,
    "terminal": "mobile",
-   "viable": 157
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 72,
-   "key": "party_supply_store",
-   "kind": "business",
-   "label": "Party supply store",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "photo_events",
-   "seen": 357,
-   "terminal": "mobile",
-   "viable": 145
+   "viable": 161
   },
   {
    "family": "trades",
@@ -9495,9 +9726,34 @@
     "SK"
    ],
    "rule": "cleaning",
-   "seen": 239,
+   "seen": 262,
    "terminal": "mobile",
-   "viable": 140
+   "viable": 155
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 72,
+   "key": "party_supply_store",
+   "kind": "business",
+   "label": "Party supply store",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "photo_events",
+   "seen": 377,
+   "terminal": "mobile",
+   "viable": 150
   },
   {
    "family": "restaurant",
@@ -9519,9 +9775,9 @@
     "SK"
    ],
    "rule": "bars",
-   "seen": 169,
+   "seen": 182,
    "terminal": "portable",
-   "viable": 134
+   "viable": 144
   },
   {
    "family": "other",
@@ -9544,9 +9800,9 @@
     "SK"
    ],
    "rule": "b2b",
-   "seen": 210,
+   "seen": 223,
    "terminal": "countertop",
-   "viable": 118
+   "viable": 120
   },
   {
    "family": "other",
@@ -9569,9 +9825,33 @@
     "SK"
    ],
    "rule": "repair",
-   "seen": 148,
+   "seen": 155,
    "terminal": "countertop",
-   "viable": 96
+   "viable": 100
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:46Z",
+   "fit": 72,
+   "key": "dj_service",
+   "kind": "business",
+   "label": "Dj service",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "ON",
+    "PE",
+    "SK"
+   ],
+   "rule": "photo_events",
+   "seen": 146,
+   "terminal": "mobile",
+   "viable": 98
   },
   {
    "family": "professional",
@@ -9594,9 +9874,9 @@
     "SK"
    ],
    "rule": "g_professional",
-   "seen": 181,
+   "seen": 194,
    "terminal": "countertop",
-   "viable": 87
+   "viable": 93
   },
   {
    "family": "automotive",
@@ -9619,36 +9899,9 @@
     "SK"
    ],
    "rule": "auto_sales",
-   "seen": 109,
+   "seen": 113,
    "terminal": "countertop",
-   "viable": 87
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 60,
-   "key": "hockey_arena",
-   "kind": "business",
-   "label": "Hockey arena",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NU",
-    "ON",
-    "PE",
-    "QC",
-    "SK",
-    "YT"
-   ],
-   "rule": "sports_club",
-   "seen": 130,
-   "terminal": "countertop",
-   "viable": 85
+   "viable": 91
   },
   {
    "family": "wellness",
@@ -9673,9 +9926,57 @@
     "YT"
    ],
    "rule": "medical_clinic",
-   "seen": 125,
+   "seen": 133,
    "terminal": "countertop",
-   "viable": 82
+   "viable": 87
+  },
+  {
+   "family": "trades",
+   "first_seen": "2026-10-19T19:05:41Z",
+   "fit": 76,
+   "key": "flooring_store",
+   "kind": "business",
+   "label": "Flooring store",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "ON",
+    "PE",
+    "QC",
+    "SK"
+   ],
+   "rule": "trades",
+   "seen": 107,
+   "terminal": "mobile",
+   "viable": 86
+  },
+  {
+   "family": "other",
+   "first_seen": "2026-10-19T19:05:41Z",
+   "fit": 76,
+   "key": "b2b_promotional_products_and_services",
+   "kind": "business",
+   "label": "B2b promotional products and services",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NB",
+    "NS",
+    "ON",
+    "SK"
+   ],
+   "rule": "print",
+   "seen": 90,
+   "terminal": "countertop",
+   "viable": 85
   },
   {
    "family": "other",
@@ -9697,56 +9998,9 @@
     "SK"
    ],
    "rule": "lodging",
-   "seen": 84,
+   "seen": 88,
    "terminal": "countertop",
-   "viable": 82
-  },
-  {
-   "family": "trades",
-   "first_seen": "2026-10-19T19:05:41Z",
-   "fit": 76,
-   "key": "flooring_store",
-   "kind": "business",
-   "label": "Flooring store",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "NT",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "trades",
-   "seen": 102,
-   "terminal": "mobile",
-   "viable": 81
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T19:05:41Z",
-   "fit": 76,
-   "key": "b2b_promotional_products_and_services",
-   "kind": "business",
-   "label": "B2b promotional products and services",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "SK"
-   ],
-   "rule": "print",
-   "seen": 84,
-   "terminal": "countertop",
-   "viable": 79
+   "viable": 85
   },
   {
    "family": "other",
@@ -9768,9 +10022,9 @@
     "SK"
    ],
    "rule": "print",
-   "seen": 96,
+   "seen": 102,
    "terminal": "countertop",
-   "viable": 77
+   "viable": 82
   },
   {
    "family": "trades",
@@ -9792,9 +10046,9 @@
     "SK"
    ],
    "rule": "cleaning",
-   "seen": 103,
+   "seen": 105,
    "terminal": "mobile",
-   "viable": 71
+   "viable": 72
   },
   {
    "family": "automotive",
@@ -9816,9 +10070,31 @@
     "PE"
    ],
    "rule": "auto_sales",
-   "seen": 110,
+   "seen": 113,
    "terminal": "countertop",
-   "viable": 69
+   "viable": 71
+  },
+  {
+   "family": "retail",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 76,
+   "key": "cupcake_shop",
+   "kind": "business",
+   "label": "Cupcake shop",
+   "picked": 2,
+   "provinces": [
+    "AB",
+    "BC",
+    "MB",
+    "NS",
+    "ON",
+    "QC",
+    "SK"
+   ],
+   "rule": "retail_generic",
+   "seen": 99,
+   "terminal": "countertop",
+   "viable": 65
   },
   {
    "family": "other",
@@ -9840,32 +10116,9 @@
     "YT"
    ],
    "rule": "lessons",
-   "seen": 81,
+   "seen": 84,
    "terminal": "countertop",
-   "viable": 60
-  },
-  {
-   "family": "other",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 80,
-   "key": "bike_repair_maintenance",
-   "kind": "business",
-   "label": "Bike repair maintenance",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "repair",
-   "seen": 73,
-   "terminal": "countertop",
-   "viable": 58
+   "viable": 62
   },
   {
    "family": "wellness",
@@ -9887,359 +10140,131 @@
     "SK"
    ],
    "rule": "sports_club",
-   "seen": 105,
+   "seen": 115,
    "terminal": "countertop",
-   "viable": 56
-  },
-  {
-   "family": "professional",
-   "first_seen": "2026-10-19T19:05:47Z",
-   "fit": 25,
-   "key": "bottled_water_company",
-   "kind": "business",
-   "label": "Bottled water company",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "QC",
-    "SK"
-   ],
-   "rule": "g_professional",
-   "seen": 71,
-   "terminal": "countertop",
-   "viable": 55
-  },
-  {
-   "family": "restaurant",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 94,
-   "key": "buffet_restaurant",
-   "kind": "business",
-   "label": "Buffet restaurant",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "restaurant",
-   "seen": 92,
-   "terminal": "portable",
-   "viable": 54
-  },
-  {
-   "family": "retail",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 76,
-   "key": "hat_store",
-   "kind": "business",
-   "label": "Hat store",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "retail_generic",
-   "seen": 109,
-   "terminal": "countertop",
-   "viable": 54
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T19:05:46Z",
-   "fit": 58,
-   "key": "oral_and_maxillofacial_surgery",
-   "kind": "business",
-   "label": "Oral and maxillofacial surgery",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "SK"
-   ],
-   "rule": "g_health",
-   "seen": 74,
-   "terminal": "countertop",
-   "viable": 43
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T18:44:45Z",
-   "fit": 65,
-   "key": "truck_rental_service",
-   "kind": "business",
-   "label": "Truck rental service",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "PE",
-    "QC",
-    "SK"
-   ],
-   "rule": "rentals_auto",
-   "seen": 626,
-   "terminal": "countertop",
-   "viable": 43
-  },
-  {
-   "family": "dental",
-   "first_seen": "2026-10-19T18:44:46Z",
-   "fit": 90,
-   "key": "teeth_whitening",
-   "kind": "business",
-   "label": "Teeth whitening",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "NB",
-    "NL",
-    "ON",
-    "PE",
-    "SK"
-   ],
-   "rule": "dental",
-   "seen": 76,
-   "terminal": "countertop",
-   "viable": 39
-  },
-  {
-   "family": "wellness",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 72,
-   "key": "fertility_clinic",
-   "kind": "business",
-   "label": "Fertility clinic",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "NB",
-    "NL",
-    "NS",
-    "ON",
-    "SK",
-    "YT"
-   ],
-   "rule": "cosmetic_med",
-   "seen": 51,
-   "terminal": "countertop",
-   "viable": 35
-  },
-  {
-   "family": "salon",
-   "first_seen": "2026-10-19T19:05:58Z",
-   "fit": 91,
-   "key": "eyelash_service",
-   "kind": "business",
-   "label": "Eyelash service",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "ON",
-    "PE",
-    "SK"
-   ],
-   "rule": "salon",
-   "seen": 47,
-   "terminal": "portable",
-   "viable": 32
+   "viable": 62
   },
   {
    "family": "other",
-   "first_seen": "2026-10-19T19:05:41Z",
-   "fit": 70,
-   "key": "circus_venue",
+   "first_seen": "2026-10-19T18:44:45Z",
+   "fit": 80,
+   "key": "bike_repair_maintenance",
    "kind": "business",
-   "label": "Circus venue",
+   "label": "Bike repair maintenance",
    "picked": 2,
    "provinces": [
     "AB",
     "BC",
     "MB",
-    "NL",
-    "NS",
-    "ON"
-   ],
-   "rule": "entertainment",
-   "seen": 45,
-   "terminal": "portable",
-   "viable": 31
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T19:05:40Z",
-   "fit": 30,
-   "key": "no_category_freight",
-   "kind": "business",
-   "label": "No category, the name suggests: Freight and logistics",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
+    "NB",
     "NS",
     "ON",
+    "QC",
     "SK"
    ],
-   "rule": "freight",
-   "seen": 29,
-   "terminal": "mobile",
-   "viable": 23
-  },
-  {
-   "family": "transport",
-   "first_seen": "2026-10-19T19:05:50Z",
-   "fit": 82,
-   "key": "roadside_assistance",
-   "kind": "business",
-   "label": "Roadside assistance",
-   "picked": 2,
-   "provinces": [
-    "AB",
-    "BC",
-    "MB",
-    "ON"
-   ],
-   "rule": "towing",
-   "seen": 25,
-   "terminal": "mobile",
-   "viable": 22
+   "rule": "repair",
+   "seen": 76,
+   "terminal": "countertop",
+   "viable": 60
   }
  ],
  "gaps": [
-  "Ontario: 54 of 2124 places searched so far",
+  "Ontario: 56 of 2124 places searched so far",
   "British Columbia: 11 of 1017 places searched so far",
   "Alberta: 20 of 1144 places searched so far",
-  "Manitoba: 12 of 677 places searched so far",
-  "Saskatchewan: 8 of 1089 places searched so far",
+  "Manitoba: 15 of 677 places searched so far",
+  "Saskatchewan: 9 of 1089 places searched so far",
   "Nova Scotia: 8 of 2405 places searched so far",
   "New Brunswick: 10 of 742 places searched so far",
   "Newfoundland and Labrador: 6 of 528 places searched so far",
   "Prince Edward Island: 9 of 492 places searched so far",
   "Yukon: 5 of 72 places searched so far",
   "Northwest Territories: 5 of 56 places searched so far",
-  "Vietnamese restaurant: 754 good businesses seen, none handed over yet",
-  "Interior design: 717 good businesses seen, none handed over yet",
-  "B2b business management service: 544 good businesses seen, none handed over yet",
-  "Psychology: 527 good businesses seen, none handed over yet",
-  "Telecommunications service: 517 good businesses seen, none handed over yet",
-  "Immigration law: 473 good businesses seen, none handed over yet",
-  "Japanese restaurant: 467 good businesses seen, none handed over yet",
-  "Courier and delivery service: 390 good businesses seen, none handed over yet",
-  "Divorce and family law: 370 good businesses seen, none handed over yet",
-  "Warehouse club store: 327 good businesses seen, none handed over yet",
-  "Theatre venue: 315 good businesses seen, none handed over yet",
-  "Criminal defense law: 307 good businesses seen, none handed over yet",
-  "Korean restaurant: 290 good businesses seen, none handed over yet",
-  "Legal service: 290 good businesses seen, none handed over yet",
-  "Personal injury law: 288 good businesses seen, none handed over yet",
+  "Vietnamese restaurant: 799 good businesses seen, none handed over yet",
+  "Interior design: 761 good businesses seen, none handed over yet",
+  "B2b business management service: 580 good businesses seen, none handed over yet",
+  "Psychology: 560 good businesses seen, none handed over yet",
+  "Telecommunications service: 559 good businesses seen, none handed over yet",
+  "Immigration law: 490 good businesses seen, none handed over yet",
+  "Japanese restaurant: 485 good businesses seen, none handed over yet",
+  "Courier and delivery service: 420 good businesses seen, none handed over yet",
+  "Divorce and family law: 388 good businesses seen, none handed over yet",
+  "Warehouse club store: 353 good businesses seen, none handed over yet",
+  "Criminal defense law: 331 good businesses seen, none handed over yet",
+  "Theatre venue: 330 good businesses seen, none handed over yet",
+  "Legal service: 307 good businesses seen, none handed over yet",
+  "Korean restaurant: 304 good businesses seen, none handed over yet",
+  "Personal injury law: 304 good businesses seen, none handed over yet",
   "B2b oil and gas: 265 good businesses seen, none handed over yet",
-  "Lingerie store: 247 good businesses seen, none handed over yet",
-  "Wholesaler: 223 good businesses seen, none handed over yet",
-  "Metal supplier: 217 good businesses seen, none handed over yet",
-  "B2b mining: 211 good businesses seen, none handed over yet",
-  "Psychotherapy: 205 good businesses seen, none handed over yet",
-  "Telecommunications company: 203 good businesses seen, none handed over yet",
-  "No category, the name suggests: Counselling and therapy: 202 good businesses seen, none handed over yet",
-  "Home decor store: 201 good businesses seen, none handed over yet",
-  "Video game store: 194 good businesses seen, none handed over yet",
-  "Home inspector: 189 good businesses seen, none handed over yet",
-  "Behavioral or mental health clinic: 183 good businesses seen, none handed over yet",
-  "Security systems: 179 good businesses seen, none handed over yet",
-  "No category, the name suggests: Lawyers: 173 good businesses seen, none handed over yet",
-  "Complementary and alternative medicine: 169 good businesses seen, none handed over yet",
-  "Medical research institute: 168 good businesses seen, none handed over yet",
-  "Windows installation: 167 good businesses seen, none handed over yet",
-  "Supplier or distributor: 165 good businesses seen, none handed over yet",
-  "Energy company: 159 good businesses seen, none handed over yet",
-  "No category, the name suggests: Hair, nail and beauty: 150 good businesses seen, none handed over yet",
-  "Photography service: 150 good businesses seen, none handed over yet",
-  "T shirt store: 146 good businesses seen, none handed over yet",
-  "Nutrition service: 144 good businesses seen, none handed over yet",
-  "Chemical plant: 142 good businesses seen, none handed over yet",
-  "Laboratory: 140 good businesses seen, none handed over yet",
-  "No category, the name suggests: Auto repair and service: 138 good businesses seen, none handed over yet",
-  "Session photography service: 137 good businesses seen, none handed over yet",
-  "Framing store: 136 good businesses seen, none handed over yet",
-  "Granite supplier: 136 good businesses seen, none handed over yet",
-  "Uniform store: 133 good businesses seen, none handed over yet",
-  "Filipino restaurant: 131 good businesses seen, none handed over yet",
-  "Distribution service: 128 good businesses seen, none handed over yet",
-  "Environmental testing service: 128 good businesses seen, none handed over yet",
-  "Food beverage distributor: 125 good businesses seen, none handed over yet"
+  "Lingerie store: 264 good businesses seen, none handed over yet",
+  "Wholesaler: 239 good businesses seen, none handed over yet",
+  "Metal supplier: 228 good businesses seen, none handed over yet",
+  "Psychotherapy: 228 good businesses seen, none handed over yet",
+  "No category, the name suggests: Counselling and therapy: 216 good businesses seen, none handed over yet",
+  "Home decor store: 210 good businesses seen, none handed over yet",
+  "Telecommunications company: 209 good businesses seen, none handed over yet",
+  "Video game store: 208 good businesses seen, none handed over yet",
+  "Home inspector: 197 good businesses seen, none handed over yet",
+  "Behavioral or mental health clinic: 196 good businesses seen, none handed over yet",
+  "No category, the name suggests: Lawyers: 190 good businesses seen, none handed over yet",
+  "Security systems: 190 good businesses seen, none handed over yet",
+  "Medical research institute: 181 good businesses seen, none handed over yet",
+  "Complementary and alternative medicine: 179 good businesses seen, none handed over yet",
+  "Supplier or distributor: 179 good businesses seen, none handed over yet",
+  "Windows installation: 176 good businesses seen, none handed over yet",
+  "Energy company: 163 good businesses seen, none handed over yet",
+  "Photography service: 159 good businesses seen, none handed over yet",
+  "No category, the name suggests: Hair, nail and beauty: 158 good businesses seen, none handed over yet",
+  "Nutrition service: 156 good businesses seen, none handed over yet",
+  "T shirt store: 156 good businesses seen, none handed over yet",
+  "Granite supplier: 147 good businesses seen, none handed over yet",
+  "Chemical plant: 146 good businesses seen, none handed over yet",
+  "Laboratory: 145 good businesses seen, none handed over yet",
+  "No category, the name suggests: Auto repair and service: 145 good businesses seen, none handed over yet",
+  "Session photography service: 144 good businesses seen, none handed over yet",
+  "Uniform store: 141 good businesses seen, none handed over yet",
+  "Filipino restaurant: 136 good businesses seen, none handed over yet",
+  "Home security: 134 good businesses seen, none handed over yet",
+  "Environmental testing service: 133 good businesses seen, none handed over yet",
+  "Food beverage distributor: 133 good businesses seen, none handed over yet",
+  "Computer wholesaler: 132 good businesses seen, none handed over yet",
+  "Distribution service: 132 good businesses seen, none handed over yet"
  ],
  "markets_known": 12800,
  "markets_source": "divisions",
  "provinces": {
   "AB": {
-   "areas_searched": 33,
-   "businesses_seen": 70716,
+   "areas_searched": 34,
+   "businesses_seen": 72111,
    "markets_known": 1144,
    "markets_searched": 20,
    "name": "Alberta",
    "people_in_known_markets": 3494853,
-   "picked": 424,
+   "picked": 441,
    "status": "started",
-   "viable_seen": 36570
+   "viable_seen": 37225
   },
   "BC": {
-   "areas_searched": 24,
-   "businesses_seen": 71061,
+   "areas_searched": 25,
+   "businesses_seen": 71214,
    "markets_known": 1017,
    "markets_searched": 11,
    "name": "British Columbia",
    "people_in_known_markets": 4333572,
-   "picked": 422,
+   "picked": 439,
    "status": "started",
-   "viable_seen": 36385
+   "viable_seen": 36433
   },
   "MB": {
-   "areas_searched": 19,
-   "businesses_seen": 26845,
+   "areas_searched": 22,
+   "businesses_seen": 26945,
    "markets_known": 677,
-   "markets_searched": 12,
+   "markets_searched": 15,
    "name": "Manitoba",
    "people_in_known_markets": 904088,
-   "picked": 222,
+   "picked": 248,
    "status": "started",
-   "viable_seen": 13148
+   "viable_seen": 13202
   },
   "NB": {
    "areas_searched": 15,
@@ -10253,19 +10278,19 @@
    "viable_seen": 6808
   },
   "NL": {
-   "areas_searched": 18,
-   "businesses_seen": 7876,
+   "areas_searched": 20,
+   "businesses_seen": 7934,
    "markets_known": 528,
    "markets_searched": 6,
    "name": "Newfoundland and Labrador",
    "people_in_known_markets": 302569,
-   "picked": 147,
+   "picked": 163,
    "status": "started",
-   "viable_seen": 3642
+   "viable_seen": 3660
   },
   "NS": {
    "areas_searched": 37,
-   "businesses_seen": 20811,
+   "businesses_seen": 20812,
    "markets_known": 2405,
    "markets_searched": 8,
    "name": "Nova Scotia",
@@ -10286,63 +10311,63 @@
    "viable_seen": 215
   },
   "NU": {
-   "areas_searched": 20,
-   "businesses_seen": 270,
+   "areas_searched": 34,
+   "businesses_seen": 311,
    "markets_known": 70,
-   "markets_searched": 20,
+   "markets_searched": 34,
    "name": "Nunavut",
    "people_in_known_markets": 30823,
-   "picked": 42,
+   "picked": 52,
    "status": "under way",
-   "viable_seen": 79
+   "viable_seen": 90
   },
   "ON": {
-   "areas_searched": 174,
-   "businesses_seen": 242310,
+   "areas_searched": 179,
+   "businesses_seen": 271969,
    "markets_known": 2124,
-   "markets_searched": 54,
+   "markets_searched": 56,
    "name": "Ontario",
    "people_in_known_markets": 13846575,
-   "picked": 3359,
+   "picked": 3539,
    "status": "started",
-   "viable_seen": 105088
+   "viable_seen": 117289
   },
   "PE": {
-   "areas_searched": 12,
-   "businesses_seen": 3981,
+   "areas_searched": 13,
+   "businesses_seen": 4388,
    "markets_known": 492,
    "markets_searched": 9,
    "name": "Prince Edward Island",
    "people_in_known_markets": 67980,
-   "picked": 116,
+   "picked": 133,
    "status": "started",
-   "viable_seen": 1852
+   "viable_seen": 2048
   },
   "QC": {
    "areas_searched": 0,
-   "businesses_seen": 17228,
+   "businesses_seen": 17576,
    "markets_known": 2384,
    "markets_searched": 0,
    "name": "Quebec",
    "people_in_known_markets": 6507607,
    "picked": 0,
    "status": "waiting: outreach in French is not set up, so Quebec is counted but not searched",
-   "viable_seen": 8262
+   "viable_seen": 8415
   },
   "SK": {
-   "areas_searched": 19,
-   "businesses_seen": 18939,
+   "areas_searched": 20,
+   "businesses_seen": 19151,
    "markets_known": 1089,
-   "markets_searched": 8,
+   "markets_searched": 9,
    "name": "Saskatchewan",
    "people_in_known_markets": 696780,
-   "picked": 215,
+   "picked": 232,
    "status": "started",
-   "viable_seen": 9134
+   "viable_seen": 9228
   },
   "YT": {
    "areas_searched": 9,
-   "businesses_seen": 1662,
+   "businesses_seen": 1667,
    "markets_known": 72,
    "markets_searched": 5,
    "name": "Yukon",
@@ -10354,25 +10379,25 @@
  },
  "release": "2026-11-18.0",
  "totals": {
-  "business_types_picked": 594,
-  "business_types_seen": 1755,
-  "business_types_viable": 1371,
+  "business_types_picked": 604,
+  "business_types_seen": 1756,
+  "business_types_viable": 1378,
   "excluded": {
-   "chain or franchise": 48084,
-   "closed": 96,
-   "duplicate": 43320,
-   "low score": 39,
-   "no contact details": 3920,
-   "not a merchant prospect": 84525,
+   "chain or franchise": 51335,
+   "closed": 104,
+   "duplicate": 47069,
+   "low score": 42,
+   "no contact details": 4138,
+   "not a merchant prospect": 90721,
    "outside Canada": 42333,
-   "province not included (Quebec waits for French outreach)": 8262,
-   "rarely takes card payments in person": 49519,
-   "restricted industry": 4771,
-   "uncertain listing": 61376
+   "province not included (Quebec waits for French outreach)": 8415,
+   "rarely takes card payments in person": 52613,
+   "restricted industry": 5131,
+   "uncertain listing": 65302
   },
-  "picked": 5520,
-  "places_scanned": 537028,
-  "runs": 19
+  "picked": 5820,
+  "places_scanned": 569413,
+  "runs": 20
  },
- "updated_at": "2026-12-06T19:18:38Z"
+ "updated_at": "2026-12-10T01:32:33Z"
 }
